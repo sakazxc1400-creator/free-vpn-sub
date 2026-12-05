@@ -1,0 +1,2362 @@
+# Подписка free-vpn-sub: https://github.com/sakazxc1400-creator/free-vpn-sub
+# Формат Clash / Mihomo, узлы проверены на живой трафик.
+mixed-port: 7890
+allow-lan: false
+mode: "rule"
+log-level: "info"
+proxies:
+  - name: "01. 🇺🇸 США · ss · 58ms · 12ч"
+    type: "ss"
+    server: "69.10.61.54"
+    port: 18854
+    cipher: "aes-128-gcm"
+    password: "Ec3+m3PsJxJrUQ7QZ5CLC90NV634egsE"
+    udp: true
+  - name: "02. 🇸🇪 Швеция · hysteria2 · 359ms · 31ч"
+    type: "hysteria2"
+    server: "50.7.38.243"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    alpn:
+      - "h3"
+  - name: "03. 🇸🇪 Швеция · hysteria2 · 373ms · 31ч"
+    type: "hysteria2"
+    server: "50.7.38.243"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "04. 🇸🇪 Швеция · hysteria2 · 376ms · 31ч"
+    type: "hysteria2"
+    server: "50.7.38.243"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    alpn:
+      - "h3"
+  - name: "05. 🇸🇪 Швеция · hysteria2 · 379ms · 31ч"
+    type: "hysteria2"
+    server: "promo.betust.net"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    alpn:
+      - "h3"
+  - name: "06. 🇦🇪 ОАЭ · hysteria2 · 382ms · 31ч"
+    type: "hysteria2"
+    server: "128.254.186.38"
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi"
+    alpn:
+      - "h3"
+  - name: "07. 🇸🇪 Швеция · hysteria2 · 383ms · 31ч"
+    type: "hysteria2"
+    server: "50.7.38.243"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    alpn:
+      - "h3"
+  - name: "08. 🇦🇪 ОАЭ · hysteria2 · 385ms · 31ч"
+    type: "hysteria2"
+    server: "128.254.186.38"
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi"
+    alpn:
+      - "h3"
+  - name: "09. 🇸🇪 Швеция · hysteria2 · 390ms · 31ч"
+    type: "hysteria2"
+    server: "promo.betust.net"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    alpn:
+      - "h3"
+  - name: "10. 🇬🇧 Британия · ss · 247ms · 31ч"
+    type: "ss"
+    server: "142.202.51.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "11. 🇦🇪 ОАЭ · hysteria2 · 367ms · 31ч"
+    type: "hysteria2"
+    server: "128.254.186.146"
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "off"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "12. 🇦🇪 ОАЭ · hysteria2 · 379ms · 31ч"
+    type: "hysteria2"
+    server: "128.254.186.146"
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "off"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "13. 🇸🇪 Швеция · hysteria2 · 383ms · 31ч"
+    type: "hysteria2"
+    server: "50.7.38.243"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "14. 🇦🇪 ОАЭ · hysteria2 · 389ms · 31ч"
+    type: "hysteria2"
+    server: "128.254.186.163"
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "128.254.186.163"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "15. 🇦🇪 ОАЭ · hysteria2 · 379ms · 31ч"
+    type: "hysteria2"
+    server: "128.254.186.163"
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "16. 🇦🇪 ОАЭ · hysteria2 · 392ms"
+    type: "hysteria2"
+    server: "128.254.186.190"
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "17. 🇨🇦 Канада · vmess · 55ms"
+    type: "vmess"
+    server: "23.162.200.198"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "18. 🇨🇦 Канада · vmess · 60ms · 31ч"
+    type: "vmess"
+    server: "23.162.200.198"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "19. 🇨🇦 Канада · vmess · 71ms"
+    type: "vmess"
+    server: "23.162.200.198"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "20. 🇦🇪 ОАЭ · hysteria2 · 393ms · 31ч"
+    type: "hysteria2"
+    server: "128.254.186.190"
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi"
+    alpn:
+      - "h3"
+  - name: "21. 🇺🇸 США · ss · 65ms · 31ч"
+    type: "ss"
+    server: "67.220.73.178"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "22. 🇺🇸 США · ss · 67ms · 31ч"
+    type: "ss"
+    server: "38.64.138.135"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "23. 🇬🇧 Британия · vless · 202ms · 31ч"
+    type: "vless"
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    udp: true
+    network: "tcp"
+  - name: "24. 🇬🇧 Британия · ss · 234ms · 31ч"
+    type: "ss"
+    server: "185.176.206.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "25. 🇫🇷 Франция · ss · 296ms · 31ч"
+    type: "ss"
+    server: "79.137.99.183"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "26. 🇵🇱 Польша · vless · 385ms"
+    type: "vless"
+    server: "144.31.171.12"
+    port: 443
+    uuid: "9c26c094-b48e-4be7-9c91-f960daace09a"
+    udp: true
+    tls: true
+    servername: "pl2.omgcloud.ru"
+    client-fingerprint: "chrome"
+    network: "grpc"
+  - name: "27. 🇺🇸 США · ss · 69ms · 31ч"
+    type: "ss"
+    server: "38.128.66.32"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "28. 🇬🇧 Британия · vless · 216ms · 31ч"
+    type: "vless"
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    udp: true
+    network: "tcp"
+  - name: "29. 🇳🇱 Нидерланды · ss · 232ms · 31ч"
+    type: "ss"
+    server: "151.241.19.29"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "30. 🇫🇷 Франция · ss · 275ms · 12ч"
+    type: "ss"
+    server: "62.210.101.101"
+    port: 19329
+    cipher: "aes-128-gcm"
+    password: "RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ"
+    udp: true
+  - name: "31. 🇵🇱 Польша · vless · 396ms"
+    type: "vless"
+    server: "144.31.171.1"
+    port: 443
+    uuid: "aa3a0bcb-41e9-42cf-b083-b1fce7fc950f"
+    udp: true
+    tls: true
+    servername: "pl2.omgcloud.ru"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    network: "grpc"
+  - name: "32. 🇵🇱 Польша · hysteria2 · 526ms · 31ч"
+    type: "hysteria2"
+    server: "91.211.27.231"
+    port: 42848
+    password: "04920673-035c-410d-94e4-5b1469d3fb6f"
+    sni: "91.211.27.231"
+    alpn:
+      - "h3"
+  - name: "33. 🇵🇱 Польша · hysteria2 · 546ms · 19ч"
+    type: "hysteria2"
+    server: "91.211.27.231"
+    port: 42848
+    password: "04920673-035c-410d-94e4-5b1469d3fb6f"
+    sni: "91.211.27.231"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "34. 🇺🇸 США · ss · 64ms · 31ч"
+    type: "ss"
+    server: "67.220.73.247"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "DGjtV63aPW3E"
+    udp: true
+  - name: "35. 🇫🇷 Франция · ss · 236ms · 3ч"
+    type: "ss"
+    server: "167.17.64.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "36. 🇩🇪 Германия · ss · 237ms · 31ч"
+    type: "ss"
+    server: "185.176.204.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "37. 🇩🇪 Германия · vless · 243ms · 10ч"
+    type: "vless"
+    server: "159.195.207.238"
+    port: 49313
+    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
+    udp: true
+    network: "tcp"
+  - name: "38. 🇳🇱 Нидерланды · ss · 246ms · 31ч"
+    type: "ss"
+    server: "193.29.139.234"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "4a2rfixophdjffa8KVA4Aa"
+    udp: true
+  - name: "39. 🇩🇪 Германия · ss · 250ms · 31ч"
+    type: "ss"
+    server: "193.108.116.98"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "40. 🇫🇷 Франция · ss · 256ms · 31ч"
+    type: "ss"
+    server: "167.17.64.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "41. 🇫🇷 Франция · ss · 285ms · 31ч"
+    type: "ss"
+    server: "38.109.228.110"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "42. 🇺🇸 США · ss · 44ms · 31ч"
+    type: "ss"
+    server: "108.181.88.2"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "6yzcGxLalx0T"
+    udp: true
+  - name: "43. 🇳🇱 Нидерланды · ss · 232ms · 31ч"
+    type: "ss"
+    server: "82.38.31.178"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "44. 🇳🇱 Нидерланды · ss · 235ms · 31ч"
+    type: "ss"
+    server: "82.38.31.39"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "45. 🇳🇱 Нидерланды · ss · 237ms · 15ч"
+    type: "ss"
+    server: "108.181.124.226"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "6daLqV3AjUb3"
+    udp: true
+  - name: "46. 🇩🇪 Германия · ss · 238ms · 28ч"
+    type: "ss"
+    server: "47.245.180.177"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "47. 🇩🇪 Германия · ss · 243ms · 31ч"
+    type: "ss"
+    server: "47.254.175.2"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "48. 🇫🇷 Франция · ss · 256ms · 12ч"
+    type: "ss"
+    server: "23.162.152.245"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "ySGkGhr2sKHV"
+    udp: true
+  - name: "49. 🇫🇷 Франция · ss · 257ms · 31ч"
+    type: "ss"
+    server: "62.210.101.87"
+    port: 19327
+    cipher: "aes-128-gcm"
+    password: "RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ"
+    udp: true
+  - name: "50. 🇮🇹 Италия · ss · 271ms · 31ч"
+    type: "ss"
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "51. 🇵🇱 Польша · hysteria2 · 499ms · 31ч"
+    type: "hysteria2"
+    server: "91.211.27.231"
+    port: 42848
+    password: "04920673-035c-410d-94e4-5b1469d3fb6f"
+    alpn:
+      - "h3"
+  - name: "52. 🇵🇱 Польша · hysteria2 · 520ms · 31ч"
+    type: "hysteria2"
+    server: "91.211.27.231"
+    port: 42848
+    password: "04920673-035c-410d-94e4-5b1469d3fb6f"
+    sni: "171.22.183.158"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "53. 🇺🇸 США · ss · 56ms · 31ч"
+    type: "ss"
+    server: "40.160.86.43"
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "itzvpn@321"
+    udp: true
+  - name: "54. 🇲🇹 MT · vless · 148ms · 3ч"
+    type: "vless"
+    server: "46.202.30.193"
+    port: 443
+    uuid: "536b3bb6-5c30-4db6-9036-eda873c01767"
+    udp: true
+    tls: true
+    servername: "worker3.tacemor185.workers.dev"
+    client-fingerprint: "firefox"
+    network: "ws"
+    ws-opts:
+      path: "/PRqCczzbfWhvkKK6"
+      headers:
+        Host: "worker3.tacemor185.workers.dev"
+  - name: "55. 🇩🇪 Германия · ss · 230ms · 31ч"
+    type: "ss"
+    server: "185.226.172.8"
+    port: 8008
+    cipher: "aes-256-gcm"
+    password: "XKFKl2rULjIp74"
+    udp: true
+  - name: "56. 🇩🇪 Германия · ss · 234ms · 10ч"
+    type: "ss"
+    server: "8.209.73.203"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "57. 🇨🇭 Швейцария · ss · 271ms · 31ч"
+    type: "ss"
+    server: "23.166.88.127"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "58. 🇨🇭 Швейцария · ss · 288ms · 31ч"
+    type: "ss"
+    server: "23.166.88.189"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "59. 🇨🇭 Швейцария · ss · 311ms · 31ч"
+    type: "ss"
+    server: "186.190.215.251"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "60. 🇨🇭 Швейцария · vmess · 327ms · 3ч"
+    type: "vmess"
+    server: "179.43.140.24"
+    port: 42831
+    uuid: "a925a98c-ad7a-40c6-9fdf-130a1de69416"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "h2"
+    h2-opts:
+      host:
+        - "down-cdn.dingtalk.com"
+      path: "/3x"
+  - name: "61. 🇮🇹 Италия · ss · 252ms · 31ч"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "62. 🇦🇹 Австрия · ss · 259ms · 31ч"
+    type: "ss"
+    server: "152.53.1.57"
+    port: 8388
+    cipher: "chacha20-ietf-poly1305"
+    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    udp: true
+  - name: "63. 🇫🇷 Франция · ss · 265ms · 31ч"
+    type: "ss"
+    server: "23.162.152.245"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "ySGkGhr2sKHV"
+    udp: true
+  - name: "64. 🇨🇭 Швейцария · ss · 267ms · 31ч"
+    type: "ss"
+    server: "79.127.184.75"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "65. 🇮🇹 Италия · ss · 277ms · 31ч"
+    type: "ss"
+    server: "202.50.253.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "66. 🇮🇹 Италия · ss · 288ms · 31ч"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "67. 🇮🇹 Италия · ss · 306ms · 31ч"
+    type: "ss"
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "68. 🇨🇿 Чехия · vless · 451ms · 3ч"
+    type: "vless"
+    server: "153.76.190.31"
+    port: 2083
+    uuid: "d6eb8a46-e6a4-4891-b22e-dfaa609c6afd"
+    udp: true
+    tls: true
+    servername: "speedtestmark.com"
+    client-fingerprint: "ios"
+    network: "ws"
+    ws-opts:
+      path: "/vless-ws"
+  - name: "69. 🇨🇦 Канада · vmess · 63ms"
+    type: "vmess"
+    server: "134.195.196.211"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "70. 🇨🇦 Канада · vmess · 68ms · 31ч"
+    type: "vmess"
+    server: "134.195.196.211"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "71. 🇨🇦 Канада · vmess · 74ms · 3ч"
+    type: "vmess"
+    server: "134.195.196.211"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "72. 🇩🇪 Германия · ss · 246ms · 31ч"
+    type: "ss"
+    server: "8.209.117.187"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "73. 🇮🇹 Италия · ss · 273ms · 31ч"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "74. 🇮🇹 Италия · ss · 281ms · 31ч"
+    type: "ss"
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "75. 🇸🇪 Швеция · ss · 284ms · 31ч"
+    type: "ss"
+    server: "138.199.55.243"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "76. 🇮🇹 Италия · ss · 284ms · 31ч"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "77. 🇵🇱 Польша · vless · 371ms"
+    type: "vless"
+    server: "45.194.66.177"
+    port: 443
+    uuid: "352a250d-080b-47b5-b7db-f9f8fa31c551"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "31tawwo0.virtual-network.lol"
+    network: "tcp"
+  - name: "78. 🇪🇸 Испания · vless · 400ms"
+    type: "vless"
+    server: "212.227.235.66"
+    port: 2053
+    uuid: "06b21aa9-65fe-4896-b0b6-a72182e1ed8a"
+    udp: true
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU"
+      short-id: "385366c80310403d"
+    network: "tcp"
+  - name: "79. 🇧🇾 Беларусь · vless · 417ms · 15ч"
+    type: "vless"
+    server: "79.182.70.192"
+    port: 443
+    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
+    udp: true
+    tls: true
+    servername: "15d7fft.nl11.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4"
+      short-id: "c71118d9399fb8c2"
+    network: "tcp"
+  - name: "80. 🇱🇻 Латвия · hysteria2 · 570ms · 31ч"
+    type: "hysteria2"
+    server: "104.165.205.42"
+    port: 8443
+    password: "54d2f622-fd71-4f5f-8813-832b68f4ca3b"
+    sni: "speedtestmark.com"
+    alpn:
+      - "h3"
+  - name: "81. 🇮🇱 Израиль · hysteria2 · 1048ms · 12ч"
+    type: "hysteria2"
+    server: "129.159.156.109"
+    port: 50160
+    password: "f25f19f29ce3fb53a35bf1b35b452a43"
+    sni: "www.bing.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "82. 🇨🇦 Канада · vmess · 78ms"
+    type: "vmess"
+    server: "134.195.196.211"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "83. 🇨🇭 Швейцария · ss · 289ms · 31ч"
+    type: "ss"
+    server: "208.69.78.133"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "ncIkubmoDGslAA"
+    udp: true
+  - name: "84. 🇨🇭 Швейцария · ss · 307ms · 12ч"
+    type: "ss"
+    server: "79.127.184.104"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "85. 🇫🇮 Финляндия · vmess · 341ms · 3ч"
+    type: "vmess"
+    server: "185.212.149.7"
+    port: 2053
+    uuid: "aeb3c019-ae83-4677-af97-846baa787ad5"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "h2"
+    h2-opts:
+      path: "/3x"
+  - name: "86. 🇧🇾 Беларусь · vless · 408ms · 15ч"
+    type: "vless"
+    server: "79.182.70.192"
+    port: 443
+    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
+    udp: true
+    tls: true
+    servername: "15d7fft.nl11.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4"
+      short-id: "c71118d9399fb8c2"
+    network: "tcp"
+  - name: "87. 🇷🇴 Румыния · hysteria2 · 3152ms · 28ч"
+    type: "hysteria2"
+    server: "185.156.44.99"
+    port: 443
+    password: "gf1:gfhysteria2024"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "88. 🇨🇦 Канада · vless · 72ms · 15ч"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 443
+    uuid: "5f4e9bd0-4c9a-416b-92c3-ca43174728de"
+    udp: true
+    tls: true
+    servername: "farsnewsir.pages.dev"
+    alpn:
+      - "http/1.1"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "farsnewsir.pages.dev"
+  - name: "89. 🇨🇭 Швейцария · ss · 306ms · 31ч"
+    type: "ss"
+    server: "79.127.184.104"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "90. 🇪🇸 Испания · ss · 320ms · 31ч"
+    type: "ss"
+    server: "108.181.121.178"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "WSyL4XTwNsdv"
+    udp: true
+  - name: "91. 🇫🇮 Финляндия · vmess · 330ms · 3ч"
+    type: "vmess"
+    server: "185.212.149.7"
+    port: 2053
+    uuid: "aeb3c019-ae83-4677-af97-846baa787ad5"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "h2"
+    h2-opts:
+      host:
+        - "down-cdn.dingtalk.com"
+      path: "/3x"
+  - name: "92. 🇦🇹 Австрия · vmess · 420ms · 12ч"
+    type: "vmess"
+    server: "154.47.19.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "93. 🇪🇸 Испания · ss · 337ms · 31ч"
+    type: "ss"
+    server: "108.181.121.170"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "qItG8SueYQcP"
+    udp: true
+  - name: "94. 🇬🇧 Британия · ss · 235ms · 28ч"
+    type: "ss"
+    server: "66.163.117.245"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "n87cM0Lv7Y3T"
+    udp: true
+  - name: "95. 🇫🇮 Финляндия · vmess · 320ms · 15ч"
+    type: "vmess"
+    server: "185.212.149.7"
+    port: 2053
+    uuid: "aeb3c019-ae83-4677-af97-846baa787ad5"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "h2"
+    h2-opts:
+      host:
+        - "down-cdn.dingtalk.com"
+      path: "/3x"
+  - name: "96. 🇹🇷 Турция · vless · 545ms · 3ч"
+    type: "vless"
+    server: "153.56.229.218"
+    port: 443
+    uuid: "ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b"
+    udp: true
+    tls: true
+    servername: "71b840t.de7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE"
+      short-id: "e572b6579ea525d4"
+    network: "tcp"
+  - name: "97. 🇦🇹 Австрия · vmess · 647ms"
+    type: "vmess"
+    server: "154.47.19.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "98. 🇹🇷 Турция · vless · 670ms · 12ч"
+    type: "vless"
+    server: "153.56.229.218"
+    port: 443
+    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
+    udp: true
+    tls: true
+    servername: "71b840t.de7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE"
+      short-id: "e572b6579ea525d4"
+    network: "tcp"
+  - name: "99. 🇹🇷 Турция · vless · 674ms · 12ч"
+    type: "vless"
+    server: "153.56.229.218"
+    port: 443
+    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
+    udp: true
+    tls: true
+    servername: "71b840t.de7.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE"
+      short-id: "e572b6579ea525d4"
+    network: "tcp"
+  - name: "100. 🇨🇴 Колумбия · ss · 203ms · 31ч"
+    type: "ss"
+    server: "149.104.107.41"
+    port: 8090
+    cipher: "aes-256-gcm"
+    password: "PCnnH6SQSnfoS27"
+    udp: true
+  - name: "101. 🇳🇱 Нидерланды · ss · 229ms · 31ч"
+    type: "ss"
+    server: "108.181.122.170"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "CJmTCCx7Ltud"
+    udp: true
+  - name: "102. 🇳🇱 Нидерланды · ss · 232ms · 15ч"
+    type: "ss"
+    server: "82.38.31.190"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "103. 🇫🇮 Финляндия · vmess · 400ms · 10ч"
+    type: "vmess"
+    server: "185.212.149.7"
+    port: 52080
+    uuid: "ec3c8b97-f308-4fee-aa16-95e2c7595acd"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "h2"
+    h2-opts:
+      path: "/3x"
+  - name: "104. 🇦🇹 Австрия · vmess · 415ms"
+    type: "vmess"
+    server: "154.47.19.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "105. 🇨🇿 Чехия · vless · 482ms · 3ч"
+    type: "vless"
+    server: "14.102.228.141"
+    port: 443
+    uuid: "50414e45-4c5f-5a45-5553-cb1b1e55af4e"
+    udp: true
+    tls: true
+    servername: "c7zq8neuuycs.shahincrow05.workers.dev"
+    network: "ws"
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/cb1b1e55af4e"
+      headers:
+        Host: "c7zq8neuuycs.shahincrow05.workers.dev"
+  - name: "106. 🇫🇮 Финляндия · hysteria2 · 526ms · 19ч"
+    type: "hysteria2"
+    server: "fi.alderfield.apruxdomain.xyz"
+    port: 443
+    password: "96c05d38-f509-4968-8970-4a11918983ec"
+    sni: "fi.alderfield.apruxdomain.xyz"
+    alpn:
+      - "h3"
+  - name: "107. 🇬🇧 Британия · ss · 232ms · 31ч"
+    type: "ss"
+    server: "38.114.120.221"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "108. 🇸🇬 Сингапур · ss · 400ms · 31ч"
+    type: "ss"
+    server: "149.88.106.73"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "109. 🇸🇬 Сингапур · vmess · 407ms · 3ч"
+    type: "vmess"
+    server: "149.88.23.207"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "110. 🇸🇬 Сингапур · vmess · 411ms · 3ч"
+    type: "vmess"
+    server: "149.88.23.207"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "111. 🇷🇴 Румыния · hysteria2 · 416ms · 19ч"
+    type: "hysteria2"
+    server: "185.156.44.99"
+    port: 443
+    password: "gf1:gfhysteria2024"
+    sni: "whatsapp.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "112. 🇸🇬 Сингапур · vmess · 422ms · 31ч"
+    type: "vmess"
+    server: "149.88.23.202"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "113. 🇸🇬 Сингапур · vmess · 424ms · 3ч"
+    type: "vmess"
+    server: "149.88.23.202"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "114. 🇸🇬 Сингапур · ss · 428ms · 31ч"
+    type: "ss"
+    server: "149.88.107.47"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "115. 🇹🇷 Турция · vless · 512ms"
+    type: "vless"
+    server: "153.56.229.218"
+    port: 443
+    uuid: "ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b"
+    udp: true
+    tls: true
+    servername: "71b840t.de7.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE"
+      short-id: "e572b6579ea525d4"
+    network: "tcp"
+  - name: "116. 🇦🇹 Австрия · vmess · 572ms · 31ч"
+    type: "vmess"
+    server: "154.47.19.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "117. 🇫🇮 Финляндия · vmess · 834ms · 3ч"
+    type: "vmess"
+    server: "185.212.149.7"
+    port: 52080
+    uuid: "ec3c8b97-f308-4fee-aa16-95e2c7595acd"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "h2"
+    h2-opts:
+      host:
+        - "down-cdn.dingtalk.com"
+      path: "/3x"
+  - name: "118. 🇯🇵 Япония · ss · 281ms · 31ч"
+    type: "ss"
+    server: "8.216.8.176"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "119. 🇧🇾 Беларусь · vless · 348ms · 15ч"
+    type: "vless"
+    server: "79.182.70.192"
+    port: 443
+    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
+    udp: true
+    tls: true
+    servername: "15d7fft.nl11.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4"
+      short-id: "c71118d9399fb8c2"
+    network: "tcp"
+  - name: "120. 🇸🇬 Сингапур · vmess · 408ms · 3ч"
+    type: "vmess"
+    server: "149.88.23.207"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "121. 🇧🇷 Бразилия · vmess · 424ms"
+    type: "vmess"
+    server: "103.14.27.207"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "122. 🇧🇷 Бразилия · vmess · 449ms"
+    type: "vmess"
+    server: "103.14.27.207"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "123. 🇧🇷 Бразилия · vmess · 465ms"
+    type: "vmess"
+    server: "103.88.232.55"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "124. 🇹🇼 Тайвань · hysteria2 · 512ms · 31ч"
+    type: "hysteria2"
+    server: "vpn-tw-002.fastervpn.world"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "google.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "125. 🇹🇼 Тайвань · hysteria2 · 519ms · 31ч"
+    type: "hysteria2"
+    server: "vpn-tw-002.fastervpn.world"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "css.rbxcdn.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "126. 🇹🇼 Тайвань · hysteria2 · 522ms · 31ч"
+    type: "hysteria2"
+    server: "103.115.109.49"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "https://t.me/oneclickvpnkeys"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "127. 🇹🇼 Тайвань · hysteria2 · 522ms · 31ч"
+    type: "hysteria2"
+    server: "vpn-tw-002.fastervpn.world"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "vpn-tw-002.fastervpn.world%5cu0026insecure%3d1%5cu0026allowinsecure%3d1"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "128. 🇹🇼 Тайвань · hysteria2 · 522ms · 31ч"
+    type: "hysteria2"
+    server: "103.115.109.49"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "https://t.me/oneclickvpnkeys"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "129. 🇫🇮 Финляндия · hysteria2 · 542ms · 19ч"
+    type: "hysteria2"
+    server: "177.202.65.183"
+    port: 443
+    password: "96c05d38-f509-4968-8970-4a11918983ec"
+    sni: "fi.alderfield.apruxdomain.xyz"
+    alpn:
+      - "h3"
+  - name: "130. 🇭🇰 Гонконг · hysteria2 · 554ms · 31ч"
+    type: "hysteria2"
+    server: "202.146.222.174"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "t.me"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "131. 🇭🇰 Гонконг · hysteria2 · 557ms · 31ч"
+    type: "hysteria2"
+    server: "202.146.222.89"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "https://t.me/clashv8"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "132. 🇭🇰 Гонконг · hysteria2 · 559ms · 31ч"
+    type: "hysteria2"
+    server: "202.146.222.29"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "133. 🇭🇰 Гонконг · hysteria2 · 560ms · 31ч"
+    type: "hysteria2"
+    server: "202.146.222.29"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d1%80%d2%b9%d2%af"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "134. 🇭🇰 Гонконг · hysteria2 · 561ms · 31ч"
+    type: "hysteria2"
+    server: "202.146.222.89"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "vk.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "135. 🇵🇱 Польша · hysteria2 · 2559ms · 3ч"
+    type: "hysteria2"
+    server: "2.26.6.2"
+    port: 443
+    password: "96c05d38-f509-4968-8970-4a11918983ec"
+    sni: "pl.alderfield.apruxdomain.xyz"
+    alpn:
+      - "h3"
+  - name: "136. 🇧🇷 Бразилия · vmess · 434ms"
+    type: "vmess"
+    server: "103.88.232.55"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "137. 🇧🇷 Бразилия · vmess · 434ms"
+    type: "vmess"
+    server: "103.88.232.55"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "138. 🇧🇷 Бразилия · vmess · 440ms · 3ч"
+    type: "vmess"
+    server: "103.88.232.55"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "139. 🇰🇷 Корея · vmess · 443ms · 31ч"
+    type: "vmess"
+    server: "129.154.61.196"
+    port: 800
+    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "140. 🇧🇷 Бразилия · vmess · 448ms"
+    type: "vmess"
+    server: "103.88.232.55"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "141. 🇰🇷 Корея · vmess · 476ms · 3ч"
+    type: "vmess"
+    server: "129.154.61.196"
+    port: 800
+    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "142. 🇿🇦 ЮАР · ss · 490ms · 31ч"
+    type: "ss"
+    server: "102.37.156.224"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "aduB9HGxQHjA2SBMRjkHX6"
+    udp: true
+  - name: "143. 🇹🇼 Тайвань · hysteria2 · 519ms · 31ч"
+    type: "hysteria2"
+    server: "vpn-tw-002.fastervpn.world"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "144. 🇹🇼 Тайвань · hysteria2 · 519ms · 31ч"
+    type: "hysteria2"
+    server: "vpn-tw-002.fastervpn.world"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "145. 🇰🇷 Корея · hysteria2 · 532ms · 31ч"
+    type: "hysteria2"
+    server: "152.70.237.123"
+    port: 2053
+    password: "maintell"
+    sni: "bing.comsocks5://152.70.237.238:3128"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "146. 🇰🇷 Корея · hysteria2 · 545ms · 31ч"
+    type: "hysteria2"
+    server: "152.70.237.123"
+    port: 2053
+    password: "maintell"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "147. 🇰🇷 Корея · vmess · 545ms"
+    type: "vmess"
+    server: "132.145.80.230"
+    port: 80
+    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/cctv13.m3u8"
+      headers:
+        Host: "132.145.80.230"
+  - name: "148. 🇦🇺 Австралия · hysteria2 · 586ms · 31ч"
+    type: "hysteria2"
+    server: "159.13.55.48"
+    port: 20000
+    password: "b42d90fa667942aebc734d60"
+    sni: "hy2-au2.whuiy.xyz"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    obfs: "salamander"
+    obfs-password: "b42d90fa667942aebc734d60"
+  - name: "149. 🇿🇦 ЮАР · ss · 759ms · 15ч"
+    type: "ss"
+    server: "38.54.64.62"
+    port: 17161
+    cipher: "aes-128-gcm"
+    password: "zUvUMD3P6QyYDRBV4RvAtkYYfLndc/tl"
+    udp: true
+  - name: "150. 🇷🇴 Румыния · hysteria2 · 2028ms"
+    type: "hysteria2"
+    server: "185.156.44.99"
+    port: 443
+    password: "gf1:gfhysteria2024"
+    sni: "speedtest.tinkoff.ru"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "151. 🇬🇧 Британия · ss · 235ms · 22ч"
+    type: "ss"
+    server: "18.134.246.224"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    udp: true
+  - name: "152. 🇿🇦 ЮАР · ss · 508ms · 31ч"
+    type: "ss"
+    server: "102.133.165.160"
+    port: 16233
+    cipher: "chacha20-ietf-poly1305"
+    password: "Xsy8Ox4yOV3xLlpxtjzs3X"
+    udp: true
+  - name: "153. 🇦🇹 Австрия · vmess · 573ms · 31ч"
+    type: "vmess"
+    server: "154.47.19.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "154. 🇦🇺 Австралия · hysteria2 · 585ms · 31ч"
+    type: "hysteria2"
+    server: "159.13.55.48"
+    port: 20000
+    password: "b42d90fa667942aebc734d60"
+    sni: "hy2-au2.whuiy.xyz"
+    alpn:
+      - "h3"
+    obfs: "salamander"
+    obfs-password: "b42d90fa667942aebc734d60"
+  - name: "155. 🇱🇻 Латвия · hysteria2 · 628ms · 31ч"
+    type: "hysteria2"
+    server: "104.165.205.42"
+    port: 8443
+    password: "54d2f622-fd71-4f5f-8813-832b68f4ca3b"
+    sni: "speedtestmark.com"
+    alpn:
+      - "h3"
+  - name: "156. 🇦🇹 Австрия · vmess · 637ms · 15ч"
+    type: "vmess"
+    server: "154.47.19.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "157. 🇮🇳 Индия · vmess · 2346ms · 3ч"
+    type: "vmess"
+    server: "152.67.8.205"
+    port: 80
+    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+  - name: "158. 🇮🇳 Индия · vmess · 2598ms"
+    type: "vmess"
+    server: "152.67.8.205"
+    port: 80
+    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+  - name: "159. 🇷🇺 Россия · vless · 438ms · 3ч"
+    type: "vless"
+    server: "196.240.125.18"
+    port: 8443
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "api-v1-6b0eb825.vmagnum.win"
+    client-fingerprint: "chrome"
+    network: "tcp"
+  - name: "160. 🇪🇪 Эстония · hysteria2 · 461ms · 3ч"
+    type: "hysteria2"
+    server: "31.56.187.52"
+    port: 443
+    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
+    sni: "ex.physics.rest"
+    alpn:
+      - "h3"
+  - name: "161. 🇵🇭 Филиппины · ss · 498ms · 15ч"
+    type: "ss"
+    server: "149.104.109.252"
+    port: 8882
+    cipher: "aes-256-gcm"
+    password: "kDWvXYZoTBcGkC4"
+    udp: true
+  - name: "162. 🇦🇹 Австрия · vmess · 655ms · 12ч"
+    type: "vmess"
+    server: "154.47.19.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "163. 🇦🇱 Албания · vless · 2381ms · 3ч"
+    type: "vless"
+    server: "79.182.70.220"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    servername: "15b171g.nl7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE"
+      short-id: "50a749f0eccb628c"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "5b79e8a94241"
+  - name: "164. 🇷🇴 Румыния · vless · 2639ms · 3ч"
+    type: "vless"
+    server: "13.141.36.10"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    servername: "15b171g.nl7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE"
+      short-id: "50a749f0eccb628c"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "5b79e8a94241"
+  - name: "165. 🇭🇰 Гонконг · vmess · 546ms · 10ч"
+    type: "vmess"
+    server: "0:0:0:0:0:ffff:8d0b:9561"
+    port: 666
+    uuid: "rootface"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/tg@rootface"
+  - name: "166. 🇬🇧 Британия · ss · 243ms · 31ч"
+    type: "ss"
+    server: "141.98.101.181"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+    udp: true
+  - name: "167. 🇯🇵 Япония · ss · 279ms · 31ч"
+    type: "ss"
+    server: "8.216.18.167"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "168. 🇷🇺 Россия · vless · 407ms"
+    type: "vless"
+    server: "196.240.125.227"
+    port: 8443
+    uuid: "fedcf544-dc4f-4160-affc-d6aa35fc7e58"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "api-v1-6b10251e.vmagnum.win"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
+    network: "tcp"
+  - name: "169. 🇷🇺 Россия · vless · 425ms"
+    type: "vless"
+    server: "196.240.125.18"
+    port: 8443
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "api-v1-6b0eb825.vmagnum.win"
+    client-fingerprint: "chrome"
+    network: "tcp"
+  - name: "170. 🇮🇳 Индия · vmess · 2247ms"
+    type: "vmess"
+    server: "152.67.8.205"
+    port: 80
+    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      headers:
+        Host: "in-152.67.8.205-0128"
+  - name: "171. 🇮🇳 Индия · vmess · 2430ms · 3ч"
+    type: "vmess"
+    server: "152.67.8.205"
+    port: 80
+    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+  - name: "172. 🇷🇴 Румыния · vless · 2663ms · 3ч"
+    type: "vless"
+    server: "13.141.36.10"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    servername: "5d0319t.nl7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs"
+      short-id: "361d0dd59c70516f"
+    network: "tcp"
+  - name: "173. 🇷🇴 Румыния · vless · 2667ms · 3ч"
+    type: "vless"
+    server: "13.141.36.10"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    servername: "5d0319t.nl7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs"
+      short-id: "361d0dd59c70516f"
+    network: "tcp"
+  - name: "174. 🇦🇱 Албания · vless · 2731ms · 3ч"
+    type: "vless"
+    server: "79.182.70.232"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    servername: "5d0319t.nl7.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs"
+      short-id: "361d0dd59c70516f"
+    network: "tcp"
+  - name: "175. 🇦🇱 Албания · vless · 3661ms · 3ч"
+    type: "vless"
+    server: "79.182.70.232"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    servername: "5d0319t.nl7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs"
+      short-id: "361d0dd59c70516f"
+    network: "tcp"
+  - name: "176. 🇷🇺 Россия · vless · 413ms"
+    type: "vless"
+    server: "196.240.125.226"
+    port: 8443
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "api-v1-6b0f0c5e.vmagnum.win"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+    network: "tcp"
+  - name: "177. 🇷🇺 Россия · vless · 417ms · 3ч"
+    type: "vless"
+    server: "196.240.125.226"
+    port: 8443
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "api-v1-6b0f0c5e.vmagnum.win"
+    client-fingerprint: "chrome"
+    network: "tcp"
+  - name: "178. 🇷🇺 Россия · vless · 438ms"
+    type: "vless"
+    server: "196.240.125.226"
+    port: 8443
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "api-v1-6b0f0c5e.vmagnum.win"
+    client-fingerprint: "chrome"
+    network: "tcp"
+  - name: "179. 🇫🇮 Финляндия · vmess · 1144ms · 3ч"
+    type: "vmess"
+    server: "185.212.149.7"
+    port: 52080
+    uuid: "ec3c8b97-f308-4fee-aa16-95e2c7595acd"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "h2"
+    h2-opts:
+      host:
+        - "down-cdn.dingtalk.com"
+      path: "/3x"
+  - name: "180. 🇮🇱 Израиль · vless · 7465ms · 3ч"
+    type: "vless"
+    server: "82.27.77.239"
+    port: 443
+    uuid: "bce0bca0-e75a-466c-b660-911a0f656586"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "e8024et.de34.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "uWAyI2dQWyd0LuFqLKQk-odbuWTrsgKyf641WWd9tBc"
+      short-id: "c161c7fe4fbaa196"
+    network: "tcp"
+  - name: "181. 🇯🇵 Япония · ss · 278ms · 31ч"
+    type: "ss"
+    server: "8.216.5.230"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "182. 🇯🇵 Япония · ss · 279ms · 31ч"
+    type: "ss"
+    server: "8.216.8.84"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "183. 🇯🇵 Япония · ss · 281ms · 31ч"
+    type: "ss"
+    server: "8.216.5.89"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "184. 🇯🇵 Япония · ss · 281ms · 31ч"
+    type: "ss"
+    server: "8.216.11.25"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "185. 🇷🇺 Россия · vless · 429ms"
+    type: "vless"
+    server: "196.240.125.226"
+    port: 8443
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "api-v1-6b0f0c5e.vmagnum.win"
+    client-fingerprint: "chrome"
+    network: "tcp"
+  - name: "186. 🇹🇷 Турция · vless · 2735ms · 12ч"
+    type: "vless"
+    server: "153.56.229.207"
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "4935e4t.de25.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw"
+      short-id: "6976d670818644cc"
+    network: "tcp"
+  - name: "187. 🇹🇷 Турция · vless · 3969ms · 12ч"
+    type: "vless"
+    server: "153.56.229.207"
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "4935e4t.de25.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw"
+      short-id: "6976d670818644cc"
+    network: "tcp"
+  - name: "188. 🇺🇸 США · vless · 52ms · 3ч"
+    type: "vless"
+    server: "38.107.232.36"
+    port: 80
+    uuid: "18cf8db1-9f86-43f7-baa0-382efb7f2dfa"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/vless/"
+  - name: "189. 🇳🇱 Нидерланды · ss · 246ms · 19ч"
+    type: "ss"
+    server: "82.38.31.200"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "190. 🇯🇵 Япония · ss · 276ms · 31ч"
+    type: "ss"
+    server: "8.216.9.154"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "191. 🇯🇵 Япония · ss · 281ms · 28ч"
+    type: "ss"
+    server: "8.211.129.80"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "192. 🇰🇷 Корея · vmess · 405ms"
+    type: "vmess"
+    server: "217.142.138.61"
+    port: 80
+    uuid: "ac1b933d-afff-4487-93ef-f57130a55dff"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "h2"
+  - name: "193. 🇰🇷 Корея · vmess · 533ms · 10ч"
+    type: "vmess"
+    server: "132.145.80.230"
+    port: 80
+    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/cctv13.m3u8"
+      headers:
+        Host: "kr02.a0a.xyz"
+  - name: "194. 🇭🇰 Гонконг · vmess · 549ms · 3ч"
+    type: "vmess"
+    server: "47.244.120.197"
+    port: 36703
+    uuid: "45b83519-9c4f-4052-a11b-02e017b636d4"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/arki"
+      headers:
+        Host: "google.com"
+  - name: "195. 🇹🇷 Турция · vless · 683ms"
+    type: "vless"
+    server: "37.221.76.116"
+    port: 2092
+    uuid: "ca21222b-caf1-4418-b404-345ea713daa4"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI"
+      short-id: "716b7eba38125f3a"
+    network: "tcp"
+  - name: "196. 🇮🇳 Индия · vmess · 744ms"
+    type: "vmess"
+    server: "152.67.8.205"
+    port: 80
+    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      headers:
+        Host: "in-152.67.8.205-0204"
+  - name: "197. 🇮🇳 Индия · vmess · 809ms · 3ч"
+    type: "vmess"
+    server: "152.67.8.205"
+    port: 80
+    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+  - name: "198. 🇦🇱 Албания · ss · 1282ms · 3ч"
+    type: "ss"
+    server: "130.49.189.158"
+    port: 43558
+    cipher: "chacha20-ietf-poly1305"
+    password: "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
+    udp: true
+  - name: "199. 🇷🇴 Румыния · hysteria2 · 1453ms · 31ч"
+    type: "hysteria2"
+    server: "185.156.44.99"
+    port: 443
+    password: "gf1:gfhysteria2024"
+    sni: "google.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "200. 🇮🇳 Индия · vmess · 2785ms"
+    type: "vmess"
+    server: "152.67.8.205"
+    port: 80
+    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      headers:
+        Host: "in-152.67.8.205-0242"
+proxy-groups:
+  - name: "Авто"
+    type: "url-test"
+    url: "http://cp.cloudflare.com/generate_204"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "01. 🇺🇸 США · ss · 58ms · 12ч"
+      - "02. 🇸🇪 Швеция · hysteria2 · 359ms · 31ч"
+      - "03. 🇸🇪 Швеция · hysteria2 · 373ms · 31ч"
+      - "04. 🇸🇪 Швеция · hysteria2 · 376ms · 31ч"
+      - "05. 🇸🇪 Швеция · hysteria2 · 379ms · 31ч"
+      - "06. 🇦🇪 ОАЭ · hysteria2 · 382ms · 31ч"
+      - "07. 🇸🇪 Швеция · hysteria2 · 383ms · 31ч"
+      - "08. 🇦🇪 ОАЭ · hysteria2 · 385ms · 31ч"
+      - "09. 🇸🇪 Швеция · hysteria2 · 390ms · 31ч"
+      - "10. 🇬🇧 Британия · ss · 247ms · 31ч"
+      - "11. 🇦🇪 ОАЭ · hysteria2 · 367ms · 31ч"
+      - "12. 🇦🇪 ОАЭ · hysteria2 · 379ms · 31ч"
+      - "13. 🇸🇪 Швеция · hysteria2 · 383ms · 31ч"
+      - "14. 🇦🇪 ОАЭ · hysteria2 · 389ms · 31ч"
+      - "15. 🇦🇪 ОАЭ · hysteria2 · 379ms · 31ч"
+      - "16. 🇦🇪 ОАЭ · hysteria2 · 392ms"
+      - "17. 🇨🇦 Канада · vmess · 55ms"
+      - "18. 🇨🇦 Канада · vmess · 60ms · 31ч"
+      - "19. 🇨🇦 Канада · vmess · 71ms"
+      - "20. 🇦🇪 ОАЭ · hysteria2 · 393ms · 31ч"
+      - "21. 🇺🇸 США · ss · 65ms · 31ч"
+      - "22. 🇺🇸 США · ss · 67ms · 31ч"
+      - "23. 🇬🇧 Британия · vless · 202ms · 31ч"
+      - "24. 🇬🇧 Британия · ss · 234ms · 31ч"
+      - "25. 🇫🇷 Франция · ss · 296ms · 31ч"
+      - "26. 🇵🇱 Польша · vless · 385ms"
+      - "27. 🇺🇸 США · ss · 69ms · 31ч"
+      - "28. 🇬🇧 Британия · vless · 216ms · 31ч"
+      - "29. 🇳🇱 Нидерланды · ss · 232ms · 31ч"
+      - "30. 🇫🇷 Франция · ss · 275ms · 12ч"
+      - "31. 🇵🇱 Польша · vless · 396ms"
+      - "32. 🇵🇱 Польша · hysteria2 · 526ms · 31ч"
+      - "33. 🇵🇱 Польша · hysteria2 · 546ms · 19ч"
+      - "34. 🇺🇸 США · ss · 64ms · 31ч"
+      - "35. 🇫🇷 Франция · ss · 236ms · 3ч"
+      - "36. 🇩🇪 Германия · ss · 237ms · 31ч"
+      - "37. 🇩🇪 Германия · vless · 243ms · 10ч"
+      - "38. 🇳🇱 Нидерланды · ss · 246ms · 31ч"
+      - "39. 🇩🇪 Германия · ss · 250ms · 31ч"
+      - "40. 🇫🇷 Франция · ss · 256ms · 31ч"
+      - "41. 🇫🇷 Франция · ss · 285ms · 31ч"
+      - "42. 🇺🇸 США · ss · 44ms · 31ч"
+      - "43. 🇳🇱 Нидерланды · ss · 232ms · 31ч"
+      - "44. 🇳🇱 Нидерланды · ss · 235ms · 31ч"
+      - "45. 🇳🇱 Нидерланды · ss · 237ms · 15ч"
+      - "46. 🇩🇪 Германия · ss · 238ms · 28ч"
+      - "47. 🇩🇪 Германия · ss · 243ms · 31ч"
+      - "48. 🇫🇷 Франция · ss · 256ms · 12ч"
+      - "49. 🇫🇷 Франция · ss · 257ms · 31ч"
+      - "50. 🇮🇹 Италия · ss · 271ms · 31ч"
+      - "51. 🇵🇱 Польша · hysteria2 · 499ms · 31ч"
+      - "52. 🇵🇱 Польша · hysteria2 · 520ms · 31ч"
+      - "53. 🇺🇸 США · ss · 56ms · 31ч"
+      - "54. 🇲🇹 MT · vless · 148ms · 3ч"
+      - "55. 🇩🇪 Германия · ss · 230ms · 31ч"
+      - "56. 🇩🇪 Германия · ss · 234ms · 10ч"
+      - "57. 🇨🇭 Швейцария · ss · 271ms · 31ч"
+      - "58. 🇨🇭 Швейцария · ss · 288ms · 31ч"
+      - "59. 🇨🇭 Швейцария · ss · 311ms · 31ч"
+      - "60. 🇨🇭 Швейцария · vmess · 327ms · 3ч"
+      - "61. 🇮🇹 Италия · ss · 252ms · 31ч"
+      - "62. 🇦🇹 Австрия · ss · 259ms · 31ч"
+      - "63. 🇫🇷 Франция · ss · 265ms · 31ч"
+      - "64. 🇨🇭 Швейцария · ss · 267ms · 31ч"
+      - "65. 🇮🇹 Италия · ss · 277ms · 31ч"
+      - "66. 🇮🇹 Италия · ss · 288ms · 31ч"
+      - "67. 🇮🇹 Италия · ss · 306ms · 31ч"
+      - "68. 🇨🇿 Чехия · vless · 451ms · 3ч"
+      - "69. 🇨🇦 Канада · vmess · 63ms"
+      - "70. 🇨🇦 Канада · vmess · 68ms · 31ч"
+      - "71. 🇨🇦 Канада · vmess · 74ms · 3ч"
+      - "72. 🇩🇪 Германия · ss · 246ms · 31ч"
+      - "73. 🇮🇹 Италия · ss · 273ms · 31ч"
+      - "74. 🇮🇹 Италия · ss · 281ms · 31ч"
+      - "75. 🇸🇪 Швеция · ss · 284ms · 31ч"
+      - "76. 🇮🇹 Италия · ss · 284ms · 31ч"
+      - "77. 🇵🇱 Польша · vless · 371ms"
+      - "78. 🇪🇸 Испания · vless · 400ms"
+      - "79. 🇧🇾 Беларусь · vless · 417ms · 15ч"
+      - "80. 🇱🇻 Латвия · hysteria2 · 570ms · 31ч"
+      - "81. 🇮🇱 Израиль · hysteria2 · 1048ms · 12ч"
+      - "82. 🇨🇦 Канада · vmess · 78ms"
+      - "83. 🇨🇭 Швейцария · ss · 289ms · 31ч"
+      - "84. 🇨🇭 Швейцария · ss · 307ms · 12ч"
+      - "85. 🇫🇮 Финляндия · vmess · 341ms · 3ч"
+      - "86. 🇧🇾 Беларусь · vless · 408ms · 15ч"
+      - "87. 🇷🇴 Румыния · hysteria2 · 3152ms · 28ч"
+      - "88. 🇨🇦 Канада · vless · 72ms · 15ч"
+      - "89. 🇨🇭 Швейцария · ss · 306ms · 31ч"
+      - "90. 🇪🇸 Испания · ss · 320ms · 31ч"
+      - "91. 🇫🇮 Финляндия · vmess · 330ms · 3ч"
+      - "92. 🇦🇹 Австрия · vmess · 420ms · 12ч"
+      - "93. 🇪🇸 Испания · ss · 337ms · 31ч"
+      - "94. 🇬🇧 Британия · ss · 235ms · 28ч"
+      - "95. 🇫🇮 Финляндия · vmess · 320ms · 15ч"
+      - "96. 🇹🇷 Турция · vless · 545ms · 3ч"
+      - "97. 🇦🇹 Австрия · vmess · 647ms"
+      - "98. 🇹🇷 Турция · vless · 670ms · 12ч"
+      - "99. 🇹🇷 Турция · vless · 674ms · 12ч"
+      - "100. 🇨🇴 Колумбия · ss · 203ms · 31ч"
+      - "101. 🇳🇱 Нидерланды · ss · 229ms · 31ч"
+      - "102. 🇳🇱 Нидерланды · ss · 232ms · 15ч"
+      - "103. 🇫🇮 Финляндия · vmess · 400ms · 10ч"
+      - "104. 🇦🇹 Австрия · vmess · 415ms"
+      - "105. 🇨🇿 Чехия · vless · 482ms · 3ч"
+      - "106. 🇫🇮 Финляндия · hysteria2 · 526ms · 19ч"
+      - "107. 🇬🇧 Британия · ss · 232ms · 31ч"
+      - "108. 🇸🇬 Сингапур · ss · 400ms · 31ч"
+      - "109. 🇸🇬 Сингапур · vmess · 407ms · 3ч"
+      - "110. 🇸🇬 Сингапур · vmess · 411ms · 3ч"
+      - "111. 🇷🇴 Румыния · hysteria2 · 416ms · 19ч"
+      - "112. 🇸🇬 Сингапур · vmess · 422ms · 31ч"
+      - "113. 🇸🇬 Сингапур · vmess · 424ms · 3ч"
+      - "114. 🇸🇬 Сингапур · ss · 428ms · 31ч"
+      - "115. 🇹🇷 Турция · vless · 512ms"
+      - "116. 🇦🇹 Австрия · vmess · 572ms · 31ч"
+      - "117. 🇫🇮 Финляндия · vmess · 834ms · 3ч"
+      - "118. 🇯🇵 Япония · ss · 281ms · 31ч"
+      - "119. 🇧🇾 Беларусь · vless · 348ms · 15ч"
+      - "120. 🇸🇬 Сингапур · vmess · 408ms · 3ч"
+      - "121. 🇧🇷 Бразилия · vmess · 424ms"
+      - "122. 🇧🇷 Бразилия · vmess · 449ms"
+      - "123. 🇧🇷 Бразилия · vmess · 465ms"
+      - "124. 🇹🇼 Тайвань · hysteria2 · 512ms · 31ч"
+      - "125. 🇹🇼 Тайвань · hysteria2 · 519ms · 31ч"
+      - "126. 🇹🇼 Тайвань · hysteria2 · 522ms · 31ч"
+      - "127. 🇹🇼 Тайвань · hysteria2 · 522ms · 31ч"
+      - "128. 🇹🇼 Тайвань · hysteria2 · 522ms · 31ч"
+      - "129. 🇫🇮 Финляндия · hysteria2 · 542ms · 19ч"
+      - "130. 🇭🇰 Гонконг · hysteria2 · 554ms · 31ч"
+      - "131. 🇭🇰 Гонконг · hysteria2 · 557ms · 31ч"
+      - "132. 🇭🇰 Гонконг · hysteria2 · 559ms · 31ч"
+      - "133. 🇭🇰 Гонконг · hysteria2 · 560ms · 31ч"
+      - "134. 🇭🇰 Гонконг · hysteria2 · 561ms · 31ч"
+      - "135. 🇵🇱 Польша · hysteria2 · 2559ms · 3ч"
+      - "136. 🇧🇷 Бразилия · vmess · 434ms"
+      - "137. 🇧🇷 Бразилия · vmess · 434ms"
+      - "138. 🇧🇷 Бразилия · vmess · 440ms · 3ч"
+      - "139. 🇰🇷 Корея · vmess · 443ms · 31ч"
+      - "140. 🇧🇷 Бразилия · vmess · 448ms"
+      - "141. 🇰🇷 Корея · vmess · 476ms · 3ч"
+      - "142. 🇿🇦 ЮАР · ss · 490ms · 31ч"
+      - "143. 🇹🇼 Тайвань · hysteria2 · 519ms · 31ч"
+      - "144. 🇹🇼 Тайвань · hysteria2 · 519ms · 31ч"
+      - "145. 🇰🇷 Корея · hysteria2 · 532ms · 31ч"
+      - "146. 🇰🇷 Корея · hysteria2 · 545ms · 31ч"
+      - "147. 🇰🇷 Корея · vmess · 545ms"
+      - "148. 🇦🇺 Австралия · hysteria2 · 586ms · 31ч"
+      - "149. 🇿🇦 ЮАР · ss · 759ms · 15ч"
+      - "150. 🇷🇴 Румыния · hysteria2 · 2028ms"
+      - "151. 🇬🇧 Британия · ss · 235ms · 22ч"
+      - "152. 🇿🇦 ЮАР · ss · 508ms · 31ч"
+      - "153. 🇦🇹 Австрия · vmess · 573ms · 31ч"
+      - "154. 🇦🇺 Австралия · hysteria2 · 585ms · 31ч"
+      - "155. 🇱🇻 Латвия · hysteria2 · 628ms · 31ч"
+      - "156. 🇦🇹 Австрия · vmess · 637ms · 15ч"
+      - "157. 🇮🇳 Индия · vmess · 2346ms · 3ч"
+      - "158. 🇮🇳 Индия · vmess · 2598ms"
+      - "159. 🇷🇺 Россия · vless · 438ms · 3ч"
+      - "160. 🇪🇪 Эстония · hysteria2 · 461ms · 3ч"
+      - "161. 🇵🇭 Филиппины · ss · 498ms · 15ч"
+      - "162. 🇦🇹 Австрия · vmess · 655ms · 12ч"
+      - "163. 🇦🇱 Албания · vless · 2381ms · 3ч"
+      - "164. 🇷🇴 Румыния · vless · 2639ms · 3ч"
+      - "165. 🇭🇰 Гонконг · vmess · 546ms · 10ч"
+      - "166. 🇬🇧 Британия · ss · 243ms · 31ч"
+      - "167. 🇯🇵 Япония · ss · 279ms · 31ч"
+      - "168. 🇷🇺 Россия · vless · 407ms"
+      - "169. 🇷🇺 Россия · vless · 425ms"
+      - "170. 🇮🇳 Индия · vmess · 2247ms"
+      - "171. 🇮🇳 Индия · vmess · 2430ms · 3ч"
+      - "172. 🇷🇴 Румыния · vless · 2663ms · 3ч"
+      - "173. 🇷🇴 Румыния · vless · 2667ms · 3ч"
+      - "174. 🇦🇱 Албания · vless · 2731ms · 3ч"
+      - "175. 🇦🇱 Албания · vless · 3661ms · 3ч"
+      - "176. 🇷🇺 Россия · vless · 413ms"
+      - "177. 🇷🇺 Россия · vless · 417ms · 3ч"
+      - "178. 🇷🇺 Россия · vless · 438ms"
+      - "179. 🇫🇮 Финляндия · vmess · 1144ms · 3ч"
+      - "180. 🇮🇱 Израиль · vless · 7465ms · 3ч"
+      - "181. 🇯🇵 Япония · ss · 278ms · 31ч"
+      - "182. 🇯🇵 Япония · ss · 279ms · 31ч"
+      - "183. 🇯🇵 Япония · ss · 281ms · 31ч"
+      - "184. 🇯🇵 Япония · ss · 281ms · 31ч"
+      - "185. 🇷🇺 Россия · vless · 429ms"
+      - "186. 🇹🇷 Турция · vless · 2735ms · 12ч"
+      - "187. 🇹🇷 Турция · vless · 3969ms · 12ч"
+      - "188. 🇺🇸 США · vless · 52ms · 3ч"
+      - "189. 🇳🇱 Нидерланды · ss · 246ms · 19ч"
+      - "190. 🇯🇵 Япония · ss · 276ms · 31ч"
+      - "191. 🇯🇵 Япония · ss · 281ms · 28ч"
+      - "192. 🇰🇷 Корея · vmess · 405ms"
+      - "193. 🇰🇷 Корея · vmess · 533ms · 10ч"
+      - "194. 🇭🇰 Гонконг · vmess · 549ms · 3ч"
+      - "195. 🇹🇷 Турция · vless · 683ms"
+      - "196. 🇮🇳 Индия · vmess · 744ms"
+      - "197. 🇮🇳 Индия · vmess · 809ms · 3ч"
+      - "198. 🇦🇱 Албания · ss · 1282ms · 3ч"
+      - "199. 🇷🇴 Румыния · hysteria2 · 1453ms · 31ч"
+      - "200. 🇮🇳 Индия · vmess · 2785ms"
+  - name: "Ручной"
+    type: "select"
+    proxies:
+      - "01. 🇺🇸 США · ss · 58ms · 12ч"
+      - "02. 🇸🇪 Швеция · hysteria2 · 359ms · 31ч"
+      - "03. 🇸🇪 Швеция · hysteria2 · 373ms · 31ч"
+      - "04. 🇸🇪 Швеция · hysteria2 · 376ms · 31ч"
+      - "05. 🇸🇪 Швеция · hysteria2 · 379ms · 31ч"
+      - "06. 🇦🇪 ОАЭ · hysteria2 · 382ms · 31ч"
+      - "07. 🇸🇪 Швеция · hysteria2 · 383ms · 31ч"
+      - "08. 🇦🇪 ОАЭ · hysteria2 · 385ms · 31ч"
+      - "09. 🇸🇪 Швеция · hysteria2 · 390ms · 31ч"
+      - "10. 🇬🇧 Британия · ss · 247ms · 31ч"
+      - "11. 🇦🇪 ОАЭ · hysteria2 · 367ms · 31ч"
+      - "12. 🇦🇪 ОАЭ · hysteria2 · 379ms · 31ч"
+      - "13. 🇸🇪 Швеция · hysteria2 · 383ms · 31ч"
+      - "14. 🇦🇪 ОАЭ · hysteria2 · 389ms · 31ч"
+      - "15. 🇦🇪 ОАЭ · hysteria2 · 379ms · 31ч"
+      - "16. 🇦🇪 ОАЭ · hysteria2 · 392ms"
+      - "17. 🇨🇦 Канада · vmess · 55ms"
+      - "18. 🇨🇦 Канада · vmess · 60ms · 31ч"
+      - "19. 🇨🇦 Канада · vmess · 71ms"
+      - "20. 🇦🇪 ОАЭ · hysteria2 · 393ms · 31ч"
+      - "21. 🇺🇸 США · ss · 65ms · 31ч"
+      - "22. 🇺🇸 США · ss · 67ms · 31ч"
+      - "23. 🇬🇧 Британия · vless · 202ms · 31ч"
+      - "24. 🇬🇧 Британия · ss · 234ms · 31ч"
+      - "25. 🇫🇷 Франция · ss · 296ms · 31ч"
+      - "26. 🇵🇱 Польша · vless · 385ms"
+      - "27. 🇺🇸 США · ss · 69ms · 31ч"
+      - "28. 🇬🇧 Британия · vless · 216ms · 31ч"
+      - "29. 🇳🇱 Нидерланды · ss · 232ms · 31ч"
+      - "30. 🇫🇷 Франция · ss · 275ms · 12ч"
+      - "31. 🇵🇱 Польша · vless · 396ms"
+      - "32. 🇵🇱 Польша · hysteria2 · 526ms · 31ч"
+      - "33. 🇵🇱 Польша · hysteria2 · 546ms · 19ч"
+      - "34. 🇺🇸 США · ss · 64ms · 31ч"
+      - "35. 🇫🇷 Франция · ss · 236ms · 3ч"
+      - "36. 🇩🇪 Германия · ss · 237ms · 31ч"
+      - "37. 🇩🇪 Германия · vless · 243ms · 10ч"
+      - "38. 🇳🇱 Нидерланды · ss · 246ms · 31ч"
+      - "39. 🇩🇪 Германия · ss · 250ms · 31ч"
+      - "40. 🇫🇷 Франция · ss · 256ms · 31ч"
+      - "41. 🇫🇷 Франция · ss · 285ms · 31ч"
+      - "42. 🇺🇸 США · ss · 44ms · 31ч"
+      - "43. 🇳🇱 Нидерланды · ss · 232ms · 31ч"
+      - "44. 🇳🇱 Нидерланды · ss · 235ms · 31ч"
+      - "45. 🇳🇱 Нидерланды · ss · 237ms · 15ч"
+      - "46. 🇩🇪 Германия · ss · 238ms · 28ч"
+      - "47. 🇩🇪 Германия · ss · 243ms · 31ч"
+      - "48. 🇫🇷 Франция · ss · 256ms · 12ч"
+      - "49. 🇫🇷 Франция · ss · 257ms · 31ч"
+      - "50. 🇮🇹 Италия · ss · 271ms · 31ч"
+      - "51. 🇵🇱 Польша · hysteria2 · 499ms · 31ч"
+      - "52. 🇵🇱 Польша · hysteria2 · 520ms · 31ч"
+      - "53. 🇺🇸 США · ss · 56ms · 31ч"
+      - "54. 🇲🇹 MT · vless · 148ms · 3ч"
+      - "55. 🇩🇪 Германия · ss · 230ms · 31ч"
+      - "56. 🇩🇪 Германия · ss · 234ms · 10ч"
+      - "57. 🇨🇭 Швейцария · ss · 271ms · 31ч"
+      - "58. 🇨🇭 Швейцария · ss · 288ms · 31ч"
+      - "59. 🇨🇭 Швейцария · ss · 311ms · 31ч"
+      - "60. 🇨🇭 Швейцария · vmess · 327ms · 3ч"
+      - "61. 🇮🇹 Италия · ss · 252ms · 31ч"
+      - "62. 🇦🇹 Австрия · ss · 259ms · 31ч"
+      - "63. 🇫🇷 Франция · ss · 265ms · 31ч"
+      - "64. 🇨🇭 Швейцария · ss · 267ms · 31ч"
+      - "65. 🇮🇹 Италия · ss · 277ms · 31ч"
+      - "66. 🇮🇹 Италия · ss · 288ms · 31ч"
+      - "67. 🇮🇹 Италия · ss · 306ms · 31ч"
+      - "68. 🇨🇿 Чехия · vless · 451ms · 3ч"
+      - "69. 🇨🇦 Канада · vmess · 63ms"
+      - "70. 🇨🇦 Канада · vmess · 68ms · 31ч"
+      - "71. 🇨🇦 Канада · vmess · 74ms · 3ч"
+      - "72. 🇩🇪 Германия · ss · 246ms · 31ч"
+      - "73. 🇮🇹 Италия · ss · 273ms · 31ч"
+      - "74. 🇮🇹 Италия · ss · 281ms · 31ч"
+      - "75. 🇸🇪 Швеция · ss · 284ms · 31ч"
+      - "76. 🇮🇹 Италия · ss · 284ms · 31ч"
+      - "77. 🇵🇱 Польша · vless · 371ms"
+      - "78. 🇪🇸 Испания · vless · 400ms"
+      - "79. 🇧🇾 Беларусь · vless · 417ms · 15ч"
+      - "80. 🇱🇻 Латвия · hysteria2 · 570ms · 31ч"
+      - "81. 🇮🇱 Израиль · hysteria2 · 1048ms · 12ч"
+      - "82. 🇨🇦 Канада · vmess · 78ms"
+      - "83. 🇨🇭 Швейцария · ss · 289ms · 31ч"
+      - "84. 🇨🇭 Швейцария · ss · 307ms · 12ч"
+      - "85. 🇫🇮 Финляндия · vmess · 341ms · 3ч"
+      - "86. 🇧🇾 Беларусь · vless · 408ms · 15ч"
+      - "87. 🇷🇴 Румыния · hysteria2 · 3152ms · 28ч"
+      - "88. 🇨🇦 Канада · vless · 72ms · 15ч"
+      - "89. 🇨🇭 Швейцария · ss · 306ms · 31ч"
+      - "90. 🇪🇸 Испания · ss · 320ms · 31ч"
+      - "91. 🇫🇮 Финляндия · vmess · 330ms · 3ч"
+      - "92. 🇦🇹 Австрия · vmess · 420ms · 12ч"
+      - "93. 🇪🇸 Испания · ss · 337ms · 31ч"
+      - "94. 🇬🇧 Британия · ss · 235ms · 28ч"
+      - "95. 🇫🇮 Финляндия · vmess · 320ms · 15ч"
+      - "96. 🇹🇷 Турция · vless · 545ms · 3ч"
+      - "97. 🇦🇹 Австрия · vmess · 647ms"
+      - "98. 🇹🇷 Турция · vless · 670ms · 12ч"
+      - "99. 🇹🇷 Турция · vless · 674ms · 12ч"
+      - "100. 🇨🇴 Колумбия · ss · 203ms · 31ч"
+      - "101. 🇳🇱 Нидерланды · ss · 229ms · 31ч"
+      - "102. 🇳🇱 Нидерланды · ss · 232ms · 15ч"
+      - "103. 🇫🇮 Финляндия · vmess · 400ms · 10ч"
+      - "104. 🇦🇹 Австрия · vmess · 415ms"
+      - "105. 🇨🇿 Чехия · vless · 482ms · 3ч"
+      - "106. 🇫🇮 Финляндия · hysteria2 · 526ms · 19ч"
+      - "107. 🇬🇧 Британия · ss · 232ms · 31ч"
+      - "108. 🇸🇬 Сингапур · ss · 400ms · 31ч"
+      - "109. 🇸🇬 Сингапур · vmess · 407ms · 3ч"
+      - "110. 🇸🇬 Сингапур · vmess · 411ms · 3ч"
+      - "111. 🇷🇴 Румыния · hysteria2 · 416ms · 19ч"
+      - "112. 🇸🇬 Сингапур · vmess · 422ms · 31ч"
+      - "113. 🇸🇬 Сингапур · vmess · 424ms · 3ч"
+      - "114. 🇸🇬 Сингапур · ss · 428ms · 31ч"
+      - "115. 🇹🇷 Турция · vless · 512ms"
+      - "116. 🇦🇹 Австрия · vmess · 572ms · 31ч"
+      - "117. 🇫🇮 Финляндия · vmess · 834ms · 3ч"
+      - "118. 🇯🇵 Япония · ss · 281ms · 31ч"
+      - "119. 🇧🇾 Беларусь · vless · 348ms · 15ч"
+      - "120. 🇸🇬 Сингапур · vmess · 408ms · 3ч"
+      - "121. 🇧🇷 Бразилия · vmess · 424ms"
+      - "122. 🇧🇷 Бразилия · vmess · 449ms"
+      - "123. 🇧🇷 Бразилия · vmess · 465ms"
+      - "124. 🇹🇼 Тайвань · hysteria2 · 512ms · 31ч"
+      - "125. 🇹🇼 Тайвань · hysteria2 · 519ms · 31ч"
+      - "126. 🇹🇼 Тайвань · hysteria2 · 522ms · 31ч"
+      - "127. 🇹🇼 Тайвань · hysteria2 · 522ms · 31ч"
+      - "128. 🇹🇼 Тайвань · hysteria2 · 522ms · 31ч"
+      - "129. 🇫🇮 Финляндия · hysteria2 · 542ms · 19ч"
+      - "130. 🇭🇰 Гонконг · hysteria2 · 554ms · 31ч"
+      - "131. 🇭🇰 Гонконг · hysteria2 · 557ms · 31ч"
+      - "132. 🇭🇰 Гонконг · hysteria2 · 559ms · 31ч"
+      - "133. 🇭🇰 Гонконг · hysteria2 · 560ms · 31ч"
+      - "134. 🇭🇰 Гонконг · hysteria2 · 561ms · 31ч"
+      - "135. 🇵🇱 Польша · hysteria2 · 2559ms · 3ч"
+      - "136. 🇧🇷 Бразилия · vmess · 434ms"
+      - "137. 🇧🇷 Бразилия · vmess · 434ms"
+      - "138. 🇧🇷 Бразилия · vmess · 440ms · 3ч"
+      - "139. 🇰🇷 Корея · vmess · 443ms · 31ч"
+      - "140. 🇧🇷 Бразилия · vmess · 448ms"
+      - "141. 🇰🇷 Корея · vmess · 476ms · 3ч"
+      - "142. 🇿🇦 ЮАР · ss · 490ms · 31ч"
+      - "143. 🇹🇼 Тайвань · hysteria2 · 519ms · 31ч"
+      - "144. 🇹🇼 Тайвань · hysteria2 · 519ms · 31ч"
+      - "145. 🇰🇷 Корея · hysteria2 · 532ms · 31ч"
+      - "146. 🇰🇷 Корея · hysteria2 · 545ms · 31ч"
+      - "147. 🇰🇷 Корея · vmess · 545ms"
+      - "148. 🇦🇺 Австралия · hysteria2 · 586ms · 31ч"
+      - "149. 🇿🇦 ЮАР · ss · 759ms · 15ч"
+      - "150. 🇷🇴 Румыния · hysteria2 · 2028ms"
+      - "151. 🇬🇧 Британия · ss · 235ms · 22ч"
+      - "152. 🇿🇦 ЮАР · ss · 508ms · 31ч"
+      - "153. 🇦🇹 Австрия · vmess · 573ms · 31ч"
+      - "154. 🇦🇺 Австралия · hysteria2 · 585ms · 31ч"
+      - "155. 🇱🇻 Латвия · hysteria2 · 628ms · 31ч"
+      - "156. 🇦🇹 Австрия · vmess · 637ms · 15ч"
+      - "157. 🇮🇳 Индия · vmess · 2346ms · 3ч"
+      - "158. 🇮🇳 Индия · vmess · 2598ms"
+      - "159. 🇷🇺 Россия · vless · 438ms · 3ч"
+      - "160. 🇪🇪 Эстония · hysteria2 · 461ms · 3ч"
+      - "161. 🇵🇭 Филиппины · ss · 498ms · 15ч"
+      - "162. 🇦🇹 Австрия · vmess · 655ms · 12ч"
+      - "163. 🇦🇱 Албания · vless · 2381ms · 3ч"
+      - "164. 🇷🇴 Румыния · vless · 2639ms · 3ч"
+      - "165. 🇭🇰 Гонконг · vmess · 546ms · 10ч"
+      - "166. 🇬🇧 Британия · ss · 243ms · 31ч"
+      - "167. 🇯🇵 Япония · ss · 279ms · 31ч"
+      - "168. 🇷🇺 Россия · vless · 407ms"
+      - "169. 🇷🇺 Россия · vless · 425ms"
+      - "170. 🇮🇳 Индия · vmess · 2247ms"
+      - "171. 🇮🇳 Индия · vmess · 2430ms · 3ч"
+      - "172. 🇷🇴 Румыния · vless · 2663ms · 3ч"
+      - "173. 🇷🇴 Румыния · vless · 2667ms · 3ч"
+      - "174. 🇦🇱 Албания · vless · 2731ms · 3ч"
+      - "175. 🇦🇱 Албания · vless · 3661ms · 3ч"
+      - "176. 🇷🇺 Россия · vless · 413ms"
+      - "177. 🇷🇺 Россия · vless · 417ms · 3ч"
+      - "178. 🇷🇺 Россия · vless · 438ms"
+      - "179. 🇫🇮 Финляндия · vmess · 1144ms · 3ч"
+      - "180. 🇮🇱 Израиль · vless · 7465ms · 3ч"
+      - "181. 🇯🇵 Япония · ss · 278ms · 31ч"
+      - "182. 🇯🇵 Япония · ss · 279ms · 31ч"
+      - "183. 🇯🇵 Япония · ss · 281ms · 31ч"
+      - "184. 🇯🇵 Япония · ss · 281ms · 31ч"
+      - "185. 🇷🇺 Россия · vless · 429ms"
+      - "186. 🇹🇷 Турция · vless · 2735ms · 12ч"
+      - "187. 🇹🇷 Турция · vless · 3969ms · 12ч"
+      - "188. 🇺🇸 США · vless · 52ms · 3ч"
+      - "189. 🇳🇱 Нидерланды · ss · 246ms · 19ч"
+      - "190. 🇯🇵 Япония · ss · 276ms · 31ч"
+      - "191. 🇯🇵 Япония · ss · 281ms · 28ч"
+      - "192. 🇰🇷 Корея · vmess · 405ms"
+      - "193. 🇰🇷 Корея · vmess · 533ms · 10ч"
+      - "194. 🇭🇰 Гонконг · vmess · 549ms · 3ч"
+      - "195. 🇹🇷 Турция · vless · 683ms"
+      - "196. 🇮🇳 Индия · vmess · 744ms"
+      - "197. 🇮🇳 Индия · vmess · 809ms · 3ч"
+      - "198. 🇦🇱 Албания · ss · 1282ms · 3ч"
+      - "199. 🇷🇴 Румыния · hysteria2 · 1453ms · 31ч"
+      - "200. 🇮🇳 Индия · vmess · 2785ms"
+  - name: "AE"
+    type: "select"
+    proxies:
+      - "06. 🇦🇪 ОАЭ · hysteria2 · 382ms · 31ч"
+      - "08. 🇦🇪 ОАЭ · hysteria2 · 385ms · 31ч"
+      - "11. 🇦🇪 ОАЭ · hysteria2 · 367ms · 31ч"
+      - "12. 🇦🇪 ОАЭ · hysteria2 · 379ms · 31ч"
+      - "14. 🇦🇪 ОАЭ · hysteria2 · 389ms · 31ч"
+      - "15. 🇦🇪 ОАЭ · hysteria2 · 379ms · 31ч"
+      - "16. 🇦🇪 ОАЭ · hysteria2 · 392ms"
+      - "20. 🇦🇪 ОАЭ · hysteria2 · 393ms · 31ч"
+  - name: "AT"
+    type: "select"
+    proxies:
+      - "62. 🇦🇹 Австрия · ss · 259ms · 31ч"
+      - "92. 🇦🇹 Австрия · vmess · 420ms · 12ч"
+      - "97. 🇦🇹 Австрия · vmess · 647ms"
+      - "104. 🇦🇹 Австрия · vmess · 415ms"
+      - "116. 🇦🇹 Австрия · vmess · 572ms · 31ч"
+      - "153. 🇦🇹 Австрия · vmess · 573ms · 31ч"
+      - "156. 🇦🇹 Австрия · vmess · 637ms · 15ч"
+      - "162. 🇦🇹 Австрия · vmess · 655ms · 12ч"
+  - name: "CA"
+    type: "select"
+    proxies:
+      - "17. 🇨🇦 Канада · vmess · 55ms"
+      - "18. 🇨🇦 Канада · vmess · 60ms · 31ч"
+      - "19. 🇨🇦 Канада · vmess · 71ms"
+      - "69. 🇨🇦 Канада · vmess · 63ms"
+      - "70. 🇨🇦 Канада · vmess · 68ms · 31ч"
+      - "71. 🇨🇦 Канада · vmess · 74ms · 3ч"
+      - "82. 🇨🇦 Канада · vmess · 78ms"
+      - "88. 🇨🇦 Канада · vless · 72ms · 15ч"
+  - name: "CH"
+    type: "select"
+    proxies:
+      - "57. 🇨🇭 Швейцария · ss · 271ms · 31ч"
+      - "58. 🇨🇭 Швейцария · ss · 288ms · 31ч"
+      - "59. 🇨🇭 Швейцария · ss · 311ms · 31ч"
+      - "60. 🇨🇭 Швейцария · vmess · 327ms · 3ч"
+      - "64. 🇨🇭 Швейцария · ss · 267ms · 31ч"
+      - "83. 🇨🇭 Швейцария · ss · 289ms · 31ч"
+      - "84. 🇨🇭 Швейцария · ss · 307ms · 12ч"
+      - "89. 🇨🇭 Швейцария · ss · 306ms · 31ч"
+  - name: "DE"
+    type: "select"
+    proxies:
+      - "36. 🇩🇪 Германия · ss · 237ms · 31ч"
+      - "37. 🇩🇪 Германия · vless · 243ms · 10ч"
+      - "39. 🇩🇪 Германия · ss · 250ms · 31ч"
+      - "46. 🇩🇪 Германия · ss · 238ms · 28ч"
+      - "47. 🇩🇪 Германия · ss · 243ms · 31ч"
+      - "55. 🇩🇪 Германия · ss · 230ms · 31ч"
+      - "56. 🇩🇪 Германия · ss · 234ms · 10ч"
+      - "72. 🇩🇪 Германия · ss · 246ms · 31ч"
+  - name: "FI"
+    type: "select"
+    proxies:
+      - "85. 🇫🇮 Финляндия · vmess · 341ms · 3ч"
+      - "91. 🇫🇮 Финляндия · vmess · 330ms · 3ч"
+      - "95. 🇫🇮 Финляндия · vmess · 320ms · 15ч"
+      - "103. 🇫🇮 Финляндия · vmess · 400ms · 10ч"
+      - "106. 🇫🇮 Финляндия · hysteria2 · 526ms · 19ч"
+      - "117. 🇫🇮 Финляндия · vmess · 834ms · 3ч"
+      - "129. 🇫🇮 Финляндия · hysteria2 · 542ms · 19ч"
+      - "179. 🇫🇮 Финляндия · vmess · 1144ms · 3ч"
+  - name: "FR"
+    type: "select"
+    proxies:
+      - "25. 🇫🇷 Франция · ss · 296ms · 31ч"
+      - "30. 🇫🇷 Франция · ss · 275ms · 12ч"
+      - "35. 🇫🇷 Франция · ss · 236ms · 3ч"
+      - "40. 🇫🇷 Франция · ss · 256ms · 31ч"
+      - "41. 🇫🇷 Франция · ss · 285ms · 31ч"
+      - "48. 🇫🇷 Франция · ss · 256ms · 12ч"
+      - "49. 🇫🇷 Франция · ss · 257ms · 31ч"
+      - "63. 🇫🇷 Франция · ss · 265ms · 31ч"
+  - name: "GB"
+    type: "select"
+    proxies:
+      - "10. 🇬🇧 Британия · ss · 247ms · 31ч"
+      - "23. 🇬🇧 Британия · vless · 202ms · 31ч"
+      - "24. 🇬🇧 Британия · ss · 234ms · 31ч"
+      - "28. 🇬🇧 Британия · vless · 216ms · 31ч"
+      - "94. 🇬🇧 Британия · ss · 235ms · 28ч"
+      - "107. 🇬🇧 Британия · ss · 232ms · 31ч"
+      - "151. 🇬🇧 Британия · ss · 235ms · 22ч"
+      - "166. 🇬🇧 Британия · ss · 243ms · 31ч"
+  - name: "IT"
+    type: "select"
+    proxies:
+      - "50. 🇮🇹 Италия · ss · 271ms · 31ч"
+      - "61. 🇮🇹 Италия · ss · 252ms · 31ч"
+      - "65. 🇮🇹 Италия · ss · 277ms · 31ч"
+      - "66. 🇮🇹 Италия · ss · 288ms · 31ч"
+      - "67. 🇮🇹 Италия · ss · 306ms · 31ч"
+      - "73. 🇮🇹 Италия · ss · 273ms · 31ч"
+      - "74. 🇮🇹 Италия · ss · 281ms · 31ч"
+      - "76. 🇮🇹 Италия · ss · 284ms · 31ч"
+  - name: "JP"
+    type: "select"
+    proxies:
+      - "118. 🇯🇵 Япония · ss · 281ms · 31ч"
+      - "167. 🇯🇵 Япония · ss · 279ms · 31ч"
+      - "181. 🇯🇵 Япония · ss · 278ms · 31ч"
+      - "182. 🇯🇵 Япония · ss · 279ms · 31ч"
+      - "183. 🇯🇵 Япония · ss · 281ms · 31ч"
+      - "184. 🇯🇵 Япония · ss · 281ms · 31ч"
+      - "190. 🇯🇵 Япония · ss · 276ms · 31ч"
+      - "191. 🇯🇵 Япония · ss · 281ms · 28ч"
+rules:
+  - "DOMAIN-SUFFIX,local,DIRECT"
+  - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
+  - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
+  - "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve"
+  - "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve"
+  - "MATCH,Авто"

@@ -1,0 +1,1 @@
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.56.187.52:443?sni=ex.physics.rest&fp=firefox#160.%20%F0%9F%87%AA%F0%9F%87%AA%20%D0%AD%D1%81%D1%82%D0%BE%D0%BD%D0%B8%D1%8F%20%C2%B7%20hysteria2%20%C2%B7%20461ms%20%C2%B7%203%D1%87

@@ -1,0 +1,1 @@
+vless://536b3bb6-5c30-4db6-9036-eda873c01767@46.202.30.193:443?fp=firefox&host=worker3.tacemor185.workers.dev&path=%2FPRqCczzbfWhvkKK6&security=tls&sni=worker3.tacemor185.workers.dev&type=ws#54.%20%F0%9F%87%B2%F0%9F%87%B9%20MT%20%C2%B7%20vless%20%C2%B7%20148ms%20%C2%B7%203%D1%87
