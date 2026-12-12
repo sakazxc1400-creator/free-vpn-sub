@@ -224,3 +224,70 @@ test("refresh updates the selection without changing the chosen mirror", async (
   await expect(page.locator("tbody tr")).toHaveCount(1);
   await expect(page.locator("#mirror")).toHaveValue("1");
 });
+
+test("the globe filters servers and the search shortcut stays available", async ({ page }) => {
+  await routeData(page, { nodeData: [nodes[0], { ...nodes[1], cc: "JP" }] });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/");
+  const country = page.locator(".destination");
+  await expect(country).toContainText("Netherlands");
+  await page.getByRole("button", { name: "Next country" }).click();
+  await expect(country).toContainText("Japan");
+  await country.click();
+  await expect(page.getByLabel("Filter by country")).toHaveValue("JP");
+  await expect(page.locator("tbody tr")).toHaveCount(1);
+  await expect(page.locator("tbody")).toContainText("Japan");
+  await page.keyboard.press("/");
+  await expect(page.getByRole("searchbox")).toBeFocused();
+  await page.getByRole("button", { name: "Previous country" }).click();
+  await expect(country).toContainText("Netherlands");
+});
+
+test("speed order and favorite addresses survive filtering", async ({ page }) => {
+  await routeData(page, { nodeData: [{ ...nodes[0], mbps: 40 }, { ...nodes[1], mbps: 8 }] });
+  await page.goto("/");
+  await expect(page.locator("tbody tr").first()).toContainText("trojan");
+  await page.getByRole("button", { name: "Speed" }).click();
+  await expect(page.locator("tbody tr").first()).toContainText("Netherlands");
+  await page.getByRole("button", { name: "Favorite Netherlands vless endpoint" }).click();
+  const stored = await page.evaluate(() => JSON.parse(localStorage.getItem("fvps-endpoints")));
+  expect(stored).toEqual(["vless|" + nodes[0].addr]);
+  await page.reload();
+  await page.getByRole("button", { name: "Favorites only" }).click();
+  await expect(page.locator("tbody tr")).toHaveCount(1);
+  await expect(page.locator("tbody")).toContainText("Netherlands");
+});
+
+test("the QR dialog updates for the mirror and exports the selected plan", async ({ page }) => {
+  await routeData(page);
+  await page.goto("/");
+  await page.getByRole("tab", { name: "Full network" }).click();
+  const open = page.getByRole("button", { name: "Show subscription QR code" });
+  await open.click();
+  const dialog = page.getByRole("dialog", { name: "Full network" });
+  await expect(dialog).toBeVisible();
+  const code = dialog.locator(".qr-image svg");
+  const original = await code.innerHTML();
+  await page.keyboard.press("Escape");
+  await expect(open).toBeFocused();
+  await page.locator("#mirror").selectOption("1");
+  await open.click();
+  await expect(dialog).toBeVisible();
+  expect(await code.innerHTML()).not.toBe(original);
+  const event = page.waitForEvent("download");
+  await dialog.getByRole("button", { name: "Save QR code" }).click();
+  expect((await event).suggestedFilename()).toBe("FreeVPN-Full.svg");
+  await page.getByRole("button", { name: "Close QR code" }).click();
+  await expect(dialog).toBeHidden();
+});
+
+test("setup instructions and phone illustration change together", async ({ page }) => {
+  await routeData(page);
+  await page.goto("/");
+  await page.getByRole("button", { name: /Add your subscription/ }).click();
+  await expect(page.locator("#instruction-1")).toHaveAttribute("aria-hidden", "false");
+  await expect(page.locator(".device-screen")).toContainText("New profile");
+  await page.getByRole("button", { name: /Select a location/ }).click();
+  await expect(page.locator("#instruction-1")).toHaveAttribute("aria-hidden", "true");
+  await expect(page.locator(".device-screen")).toContainText("Locations");
+});

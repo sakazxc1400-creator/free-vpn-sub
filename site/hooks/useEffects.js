@@ -9,7 +9,7 @@ export default function useGlassPointer(ref) {
     let frame = 0;
     let visible = true;
     const move = (event) => {
-      if (!visible || frame) return;
+      if (!visible || frame || reduced.matches) return;
       frame = requestAnimationFrame(() => {
         const rect = element.getBoundingClientRect();
         element.style.setProperty("--pointer-x", `${event.clientX - rect.left}px`);

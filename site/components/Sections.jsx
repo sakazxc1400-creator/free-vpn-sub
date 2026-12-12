@@ -1,16 +1,39 @@
-import React from "react";
+import React, { useState } from "react";
 import { CopyButton, Icon } from "./Primitives.jsx";
 import { DONATION_URL, GITHUB, TON, PROTOCOLS } from "../config.js";
 
+const steps = [
+  ["Install a client", <>Choose <a href="https://github.com/hiddify/hiddify-app/releases">Hiddify</a>, v2rayNG or a Mihomo client for Clash YAML.</>],
+  ["Add your subscription", <><a href="#connect">Copy the link</a> and add it as a new profile from a URL. For a second device, scan the QR code in your app.</>],
+  ["Select a location", <>Refresh the profile in your app. Choose a server from the list and connect. Return to the app to disconnect.</>],
+];
+
 export function Guide() {
-  return <section id="how-it-works" aria-labelledby="guide-title" data-reveal>
-    <h2 id="guide-title">Setup guide</h2>
-    <ol className="steps">
-      <li><h3>Install a client</h3><p>Choose <a href="https://github.com/hiddify/hiddify-app/releases">Hiddify</a>, v2rayNG or a Mihomo client for Clash YAML.</p></li>
-      <li><h3>Import the link</h3><p><a href="#connect">Copy a subscription</a> and add it as a new profile from a URL in your app.</p></li>
-      <li><h3>Choose a server</h3><p>Refresh your profile, pick a location and connect in the app.</p></li>
-    </ol>
-    <p className="protocols">Supported protocols · {PROTOCOLS.join(", ")}</p>
+  const [active, setActive] = useState(0);
+  return <section id="how-it-works" className="width guide" aria-labelledby="guide-title" data-reveal>
+    <div>
+      <h2 id="guide-title">Setup guide</h2>
+      {steps.map(([title,copy],i) => <div className="step" key={title}>
+        <h3><button aria-controls={`instruction-${i}`} aria-expanded={i === active} aria-disabled={i === active} onClick={() => setActive(i)}>
+          <span>{i+1}</span>{title}<Icon name="plus" size={18}/>
+        </button></h3>
+        <div className="instruction" id={`instruction-${i}`} aria-hidden={i !== active} inert={i !== active}>
+          <div><p>{copy}</p></div>
+        </div>
+      </div>)}
+      <p className="protocols">{PROTOCOLS.join(" · ")}</p>
+    </div>
+    <div className="demo" aria-hidden="true">
+      <div className="device">
+        <div className="device-screen" key={active}>
+          <div className="demo-icon"><Icon name={["download","link","globe"][active]} size={39}/></div>
+          <strong>{["VPN client","New profile","Locations"][active]}</strong>
+          {active === 0 && <span className="demo-button">Install</span>}
+          {active === 1 && <><span className="demo-url">https://raw.github…</span><span className="demo-button">Import</span></>}
+          {active === 2 && ["Netherlands","Germany","Japan"].map((name,i) => <div className="demo-line" key={name}>{name}{!i && <Icon name="check" size={16}/>}</div>)}
+        </div>
+      </div>
+    </div>
   </section>;
 }
 
@@ -35,5 +58,5 @@ export function Support() {
 }
 
 export function Footer() {
-  return <footer><span>Free VPN Sub</span><a href={GITHUB}>GitHub</a><a href={GITHUB + "/blob/main/LICENSE"}>MIT License</a><a href={GITHUB + "/issues"}>Feedback</a></footer>;
+  return <footer className="width"><a className="home" href="#">FreeVPN Sub ↑</a><a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Earth imagery by NASA</a><a href={GITHUB}>GitHub</a><a href={GITHUB + "/blob/main/LICENSE"}>MIT License</a><a href={GITHUB + "/issues"}>Feedback</a></footer>;
 }

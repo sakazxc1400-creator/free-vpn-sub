@@ -1,6 +1,13 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 const paths = {
+  qr: <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14v3h3v4m4-7v3m0 4h-.1M6.5 6.5h.1m11 0h.1M6.5 17.5h.1" />,
+  back: <path d="m15 5-7 7 7 7"/>,
+  next: <path d="m9 5 7 7-7 7"/>,
+  close: <path d="M5 5l14 14M19 5 5 19"/>,
+  download: <path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/>,
+  star: <path d="m12 2 3.09 6.26 6.91 1-5 4.88L18.18 21 12 17.74 5.82 21 7 14.14 2 9.26l6.91-1Z"/>,
+  sort: <path d="M7 3v18m-5-5 5 5 5-5m5 5V3m-5 5 5-5 5 5"/>,
   down: <path d="m6 9 6 6 6-6"/>,
   heart: <path d="M12 21 3.5 12.5a5.6 5.6 0 0 1 8-8L12 5l.5-.5a5.6 5.6 0 0 1 8 8Z"/>,
   bolt: <path d="M14 2 4 14h7l-1 8 10-12h-7z"/>,
@@ -29,8 +36,8 @@ export function Icon({ name = "arrow", size = 20, ...props }) {
 
 export function Brand() {
   return <a className="brand" href="#" aria-label="Free VPN Sub home">
-    <img src="./favicon.svg" alt="" width="31" height="34" />
-    <span>FreeVPN <b>Sub</b></span>
+    <img src="./favicon.svg" alt="" width="33" height="33" />
+    <span>FreeVPN Sub</span>
   </a>;
 }
 

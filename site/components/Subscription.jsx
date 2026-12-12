@@ -2,16 +2,18 @@ import React, { useLayoutEffect, useRef, useState } from "react";
 import { MIRRORS, PLANS, importUrl } from "../config.js";
 import { snapshotState } from "../data.js";
 import { CopyButton, Icon } from "./Primitives.jsx";
+import QR from "./QR.jsx";
 import useGlassPointer from "../hooks/useEffects.js";
 
 export default function Subscription({ network }) {
   const [selected, setSelected] = useState(0);
   const [mirror, setMirror] = useState(0);
   const tablist = useRef(null);
-  useGlassPointer(tablist);
+  const panel = useRef(null);
+  useGlassPointer(panel);
   const plan = PLANS[selected];
   const url = MIRRORS[mirror][1] + plan.file;
-  const clash = selected === 3;
+  const clash = plan.file === "clash.yaml";
   const stats = network.stats.data;
   const count = network.stats.status === "ready" ? stats?.[plan.key] : null;
   const fresh = count > 0 && snapshotState(stats?.updated, network.now) === "fresh";
@@ -38,7 +40,7 @@ export default function Subscription({ network }) {
     return () => observer.disconnect();
   }, [selected]);
 
-  return <section id="connect" aria-labelledby="connect-title">
+  return <section ref={panel} id="connect" aria-labelledby="connect-title">
     <h2 className="sr-only" id="connect-title">Subscription options</h2>
     <div className="plan-tabs glass" role="tablist" aria-label="Subscription type" ref={tablist}>
       <span className="tab-indicator" aria-hidden="true" />
@@ -67,6 +69,7 @@ export default function Subscription({ network }) {
         <a className="button secondary" href={importUrl(plan, url)} title="Requires the app on your device">
           Open in {clash ? "Clash" : "Hiddify"}<Icon name="external" size={16} />
         </a>
+        <QR url={url} name={plan.name}/>
       </div>
       <div className="plan-meta">
         <span className="plan-count"><span className={`status-dot ${fresh ? "" : "neutral"}`} />{countLabel}</span>

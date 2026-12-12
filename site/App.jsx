@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import useNetwork from "./hooks/useNetwork.js";
 import useTheme from "./hooks/useTheme.js";
@@ -14,14 +14,19 @@ function App() {
   const network = useNetwork();
   const theme = useTheme();
   const page = useRef(null);
+  const [location, setLocation] = useState({ code: "" });
+  const explore = code => {
+    setLocation({ code, explore:true });
+    document.getElementById("network").scrollIntoView();
+  };
   useReveal(page);
   useEffect(() => {
-    if ("serviceWorker" in navigator) navigator.serviceWorker.getRegistrations().then((list) => list.filter((r) => r.scope === new URL("./", location.href).href).forEach((r) => r.update().catch(() => {}))).catch(() => {});
+    if ("serviceWorker" in navigator) navigator.serviceWorker.getRegistrations().then((list) => list.filter((r) => r.scope === new URL("./", window.location.href).href).forEach((r) => r.update().catch(() => {}))).catch(() => {});
   }, []);
 
   return <div ref={page} className="page-shell">
     <a className="skip-link" href="#main-content">Skip to content</a>
-    <header>
+    <header><div className="bar width">
       <Brand />
       <nav aria-label="Main navigation">
         <a href="#connect">Subscription</a>
@@ -32,13 +37,12 @@ function App() {
         <ThemeControl theme={theme} />
         <a className="github-link" href={GITHUB} aria-label="GitHub repository" title="GitHub"><Icon name="github" size={21}/></a>
       </div>
-    </header>
+    </div></header>
     <main id="main-content">
-      <Hero network={network} />
-      <Network network={network} />
+      <Hero network={network} onExplore={explore} country={location.code}/>
+      <Network network={network} location={location} onCountry={code => setLocation({ code })} />
       <Guide />
-      <Principles />
-      <Support />
+      <div className="width"><Principles /><Support /></div>
     </main>
     <Footer />
   </div>;

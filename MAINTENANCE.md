@@ -111,11 +111,21 @@ the published subpath rather than only on the Vite development server.
 
 ## Design direction
 
-The subscription controls share the first screen with a decorative globe.
-Its projected dots use [Natural Earth 1:110m land](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/).
-`site/land.json` stores occupied longitudes at two-degree latitude intervals.
-The globe animates on entry and responds to mouse movement. Reduced motion
-keeps it still. The server list uses a local copy of the Twemoji Country Flags
+The first screen projects [NASA's 2016 Black Marble map](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/)
+onto a globe. The [source image](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_01deg.jpg)
+is bundled locally as `site/public/assets/black-marble.jpg`. Credit to NASA Earth
+Observatory, Joshua Stevens, using Suomi NPP VIIRS data from Miguel Román,
+NASA Goddard Space Flight Center.
+
+The arrows rotate the globe through countries in the Everyday list. Clicking
+the country filters the table. The points in `site/coordinates.json` use the
+label coordinates from [Natural Earth 1:50m Admin 0 countries](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/).
+These mark countries approximately. Arcs are illustrative and do not show
+actual network routes. Reduced motion skips the animated rotation.
+
+QR codes are generated in the browser for the selected subscription and mirror.
+Favorites store the endpoint address and protocol locally. The server list
+uses a local copy of the Twemoji Country Flags
 font from country-flag-emoji-polyfill 0.1.10. Attribution and license terms are
 in `site/public/assets/flags-license.txt`.
 
