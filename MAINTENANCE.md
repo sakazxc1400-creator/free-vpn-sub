@@ -111,14 +111,16 @@ the published subpath rather than only on the Vite development server.
 
 ## Design direction
 
-The interface uses a web interpretation of Apple's 2025 Liquid Glass design:
-glass is limited to navigation and functional controls, while long-form content
-and the server table use opaque surfaces. Tokens cover neutral light/dark colors,
-system typography, spacing, radii, elevation, focus, and motion. The theme control
-supports light, dark, and system preferences, persists when storage is available,
-and follows system changes. Pointer highlights use refs and animation frames;
-reduced-motion, reduced-transparency, increased-contrast, and no-backdrop-filter
-fallbacks keep the content available.
+The subscription controls share the first screen with a decorative globe.
+Its projected dots use [Natural Earth 1:110m land](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/).
+`site/land.json` stores occupied longitudes at two-degree latitude intervals.
+The globe animates on entry and responds to mouse movement. Reduced motion
+keeps it still. The server list uses a local copy of the Twemoji Country Flags
+font from country-flag-emoji-polyfill 0.1.10. Attribution and license terms are
+in `site/public/assets/flags-license.txt`.
+
+The light, dark and system theme options persist when storage is available.
+The interface also supports reduced transparency and higher contrast.
 
 Browser tests mock subscription data; screenshot counts are fixtures, not claims
 about the live network. Real node availability still requires `python collect.py`

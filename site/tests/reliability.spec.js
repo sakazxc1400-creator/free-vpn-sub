@@ -191,3 +191,36 @@ test("reduced motion leaves all content available and focus visible", async ({ p
   await expect(page.getByRole("tab", { name: "Clash / Mihomo" })).toBeFocused();
   await expect(page.locator("html")).toHaveCSS("scroll-behavior", "auto");
 });
+
+test("mobile subscription stays usable at 320px with large text", async ({ browser, baseURL }) => {
+  const page = await browser.newPage({ baseURL, viewport: { width: 320, height: 720 }, hasTouch: true, reducedMotion: "reduce" });
+  try {
+    await routeData(page);
+    await page.goto("/free-vpn-sub/");
+    await page.addStyleTag({ content: "html {font-size:24px}" });
+    await expect(page.getByRole("button", { name: "Copy subscription" })).toBeInViewport();
+    await expect(page.locator(".art")).toHaveCSS("animation-name", "none");
+    const width = await page.evaluate(() => {
+      const title = document.querySelector("h1 span");
+      return { overflow: document.documentElement.scrollWidth > innerWidth, clipped: title.scrollWidth > title.clientWidth + 1 };
+    });
+    expect(width).toEqual({ overflow: false, clipped: false });
+    await page.getByRole("tab", { name: "Clash / Mihomo" }).tap();
+    await expect(page.getByRole("textbox", { name: "Subscription URL" })).toHaveValue(/clash\.yaml$/);
+    await expect(page.getByRole("link", { name: "Open in Clash" })).toBeVisible();
+  } finally {
+    await page.close();
+  }
+});
+
+test("refresh updates the selection without changing the chosen mirror", async ({ page }) => {
+  await routeData(page);
+  await page.goto("/");
+  await expect(page.getByText("2 servers in this snapshot")).toBeVisible();
+  await page.locator("#mirror").selectOption("1");
+  await routeData(page, { stats: { ...freshStats(), published: 1 }, nodeData: nodes.slice(0, 1) });
+  await page.getByRole("button", { name: "Refresh network data" }).click();
+  await expect(page.getByText("1 server in this snapshot")).toBeVisible();
+  await expect(page.locator("tbody tr")).toHaveCount(1);
+  await expect(page.locator("#mirror")).toHaveValue("1");
+});

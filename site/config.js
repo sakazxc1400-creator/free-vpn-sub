@@ -11,10 +11,10 @@ export const MIRRORS = [
 ];
 
 export const PLANS = [
-  { name: "Everyday", file: "sub.txt", key: "published", eyebrow: "The essential list", title: "A balanced place to start.", description: "Up to 200 traffic-tested servers, balanced across countries. Every node passed the automated HTTPS check.", foot: "For Hiddify, v2rayNG, and other subscription clients." },
-  { name: "Stable", file: "sub-stable.txt", key: "stable", eyebrow: "Proven over time", title: "Consistency, earned.", description: "Servers that passed six consecutive HTTPS checks. A smaller list with a track record.", foot: "This list can be empty until enough checks have completed." },
-  { name: "Full network", file: "sub-full.txt", key: "published_full", eyebrow: "The wider network", title: "More routes, clearly marked.", description: "Every server that passed the traffic check, including nodes that failed HTTPS verification. Those nodes carry a warning.", foot: "Use Everyday when you want HTTPS-verified nodes only." },
-  { name: "Clash / Mihomo", file: "clash.yaml", key: "published", eyebrow: "Ready for your client", title: "One YAML. Your client.", description: "Automatic and manual selection groups, country groups, and HTTPS-verified nodes for Mihomo-based clients.", foot: "Compatible with Clash Verge Rev, FlClash, and Mihomo." },
+  { name: "Everyday", file: "sub.txt", key: "published", description: "Up to 200 servers with verified HTTPS access." },
+  { name: "Stable", file: "sub-stable.txt", key: "stable", description: "Servers that passed six consecutive HTTPS checks." },
+  { name: "Full network", compact: "Full", file: "sub-full.txt", key: "published_full", description: "All traffic-tested servers. A warning marks failed HTTPS checks." },
+  { name: "Clash / Mihomo", compact: "Clash", file: "clash.yaml", key: "published", description: "YAML with automatic selection and country groups for Mihomo." },
 ];
 
 export const PROTOCOLS = ["VLESS", "VMess", "Trojan", "Shadowsocks", "Hysteria2", "TUIC"];

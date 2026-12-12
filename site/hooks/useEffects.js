@@ -56,36 +56,6 @@ export function useCountUp(target, duration = 900) {
   return value;
 }
 
-export function useParallax(ref, strength = 10) {
-  useEffect(() => {
-    const element = ref.current;
-    if (!element || !window.matchMedia("(pointer: fine)").matches || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
-    let frame = 0;
-    const move = (event) => {
-      if (frame) return;
-      frame = requestAnimationFrame(() => {
-        const rect = element.getBoundingClientRect();
-        const x = (event.clientX - rect.left) / rect.width - .5;
-        const y = (event.clientY - rect.top) / rect.height - .5;
-        element.style.setProperty("--parallax-x", `${(-x * strength).toFixed(2)}px`);
-        element.style.setProperty("--parallax-y", `${(-y * strength).toFixed(2)}px`);
-        frame = 0;
-      });
-    };
-    const leave = () => {
-      element.style.setProperty("--parallax-x", "0px");
-      element.style.setProperty("--parallax-y", "0px");
-    };
-    element.addEventListener("pointermove", move, { passive: true });
-    element.addEventListener("pointerleave", leave);
-    return () => {
-      cancelAnimationFrame(frame);
-      element.removeEventListener("pointermove", move);
-      element.removeEventListener("pointerleave", leave);
-    };
-  }, [ref, strength]);
-}
-
 export function useReveal(ref) {
   useEffect(() => {
     const root = ref.current;

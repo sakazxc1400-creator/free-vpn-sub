@@ -1,6 +1,12 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 const paths = {
+  down: <path d="m6 9 6 6 6-6"/>,
+  heart: <path d="M12 21 3.5 12.5a5.6 5.6 0 0 1 8-8L12 5l.5-.5a5.6 5.6 0 0 1 8 8Z"/>,
+  bolt: <path d="M14 2 4 14h7l-1 8 10-12h-7z"/>,
+  server: <><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h1M7 17.5h1"/></>,
+  github: <path fill="currentColor" stroke="none" d="M12 .7a11.55 11.55 0 0 0-3.65 22.5c.58.1.79-.25.79-.56v-2.16c-3.22.7-3.9-1.36-3.9-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.57-.29-5.27-1.28-5.27-5.7 0-1.26.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.06 0 0 .98-.31 3.18 1.19a11 11 0 0 1 5.79 0c2.2-1.5 3.17-1.19 3.17-1.19.64 1.59.24 2.77.12 3.06.75.81 1.19 1.85 1.19 3.1 0 4.44-2.71 5.42-5.29 5.71.42.36.79 1.07.79 2.15v3.16c0 .31.21.67.79.56A11.55 11.55 0 0 0 12 .7Z"/>,
+
   arrow: <><path d="M5 12h14M12 5l7 7-7 7" /></>,
   external: <><path d="M7 17 17 7M7 7h10v10" /></>,
   copy: <><rect x="8" y="8" width="12" height="12" rx="2" /><path d="M16 8V4H4v12h4" /></>,
@@ -22,7 +28,10 @@ export function Icon({ name = "arrow", size = 20, ...props }) {
 }
 
 export function Brand() {
-  return <a className="brand" href="#" aria-label="Free VPN Sub home"><svg className="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17c4-9 18-9 22 0M9 21c3-5 11-5 14 0" /><circle cx="16" cy="25" r="2" /></svg><span>freevpn<span className="brand-sub"> / sub</span></span></a>;
+  return <a className="brand" href="#" aria-label="Free VPN Sub home">
+    <img src="./favicon.svg" alt="" width="31" height="34" />
+    <span>FreeVPN <b>Sub</b></span>
+  </a>;
 }
 
 export async function copyText(text) {
@@ -79,9 +88,5 @@ export function ThemeControl({ theme }) {
     theme.setPreference(THEME_OPTIONS[next][0]);
     list.current?.querySelectorAll('[role="radio"]')[next]?.focus();
   };
-  return <div className="theme-control glass" role="radiogroup" aria-label="Theme" ref={list} onKeyDown={onKeyDown}><span className="theme-indicator" aria-hidden="true" />{THEME_OPTIONS.map(([value, icon, label]) => <button key={value} type="button" role="radio" aria-checked={theme.preference === value} tabIndex={theme.preference === value ? 0 : -1} onClick={() => theme.setPreference(value)}><Icon name={icon} size={15} /><span>{label}</span></button>)}</div>;
-}
-
-export function SectionHeading({ index, eyebrow, title, children, id }) {
-  return <div className="section-heading"><div><div className="eyebrow"><span>{index}</span>{eyebrow}</div><h2 id={id}>{title}</h2></div>{children && <p>{children}</p>}</div>;
+  return <div className="theme-control glass" role="radiogroup" aria-label="Theme" ref={list} onKeyDown={onKeyDown}><span className="theme-indicator" aria-hidden="true" />{THEME_OPTIONS.map(([value, icon, label]) => <button key={value} type="button" role="radio" title={label} aria-checked={theme.preference === value} tabIndex={theme.preference === value ? 0 : -1} onClick={() => theme.setPreference(value)}><Icon name={icon} size={16} /><span className="sr-only">{label}</span></button>)}</div>;
 }

@@ -31,7 +31,7 @@ export default function useTheme() {
     document.documentElement.dataset.theme = resolved;
     document.documentElement.dataset.themePreference = preference;
     document.documentElement.style.colorScheme = resolved;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", resolved === "dark" ? "#11161b" : "#eef2f4");
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", resolved === "dark" ? "#0c101c" : "#f5f7fc");
     try { localStorage.setItem("fvps-theme", preference); } catch { /* Storage is optional. */ }
   }, [preference, system]);
 
