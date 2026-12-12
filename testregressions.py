@@ -38,6 +38,18 @@ def node(link=None, **values):
 
 
 class ParsingTests(unittest.TestCase):
+    def test_long_links_are_skipped_instead_of_truncated(self):
+        prefix = "trojan://pw@1.2.3.4:443?path="
+        valid = prefix.ljust(collect.MAX_LINK_LENGTH, "x")
+        payload = valid + "y\n" + valid
+        for source in (payload, b64(payload)):
+            self.assertEqual(collect.extract_links(source), [valid])
+        self.assertIsNone(collect.parse_link(valid + "y"))
+
+    def test_ipv6_address_keeps_port_separate(self):
+        self.assertEqual(node("trojan://pw@[2606:4700:4700::1111]:443").addr,
+                         "[2606:4700:4700::1111]:443")
+
     def test_credentials_are_not_truncated_or_case_folded(self):
         pairs = [
             ("trojan://Secret@1.2.3.4:443", "trojan://secret@1.2.3.4:443"),
@@ -101,6 +113,26 @@ class ParsingTests(unittest.TestCase):
 
 
 class SelectionTests(unittest.TestCase):
+    def test_stable_requires_consecutive_https_successes(self):
+        history = {"nodes": {}}
+        now = datetime(2026, 11, 13, 12, tzinfo=timezone.utc)
+        current = node(verified=True)
+        for i in range(collect.STABLE_RUNS * 2):
+            current.tls_ok = i != collect.STABLE_RUNS - 1
+            collect.apply_history(history, [current], now + timedelta(minutes=30 * i))
+            self.assertEqual(bool(collect.pick_stable([current])), i == 2 * collect.STABLE_RUNS - 1)
+        self.assertEqual(current.streak, 2 * collect.STABLE_RUNS)
+        collect.apply_history(history, [], now + timedelta(hours=6))
+        collect.apply_history(history, [current], now + timedelta(hours=7))
+        self.assertFalse(collect.pick_stable([current]))
+
+    def test_old_traffic_history_does_not_prove_https(self):
+        current = node(verified=True, tls_ok=True)
+        history = {"nodes": {current.key: {"last": "2026-11-13T11:00:00Z", "streak": 7}}}
+        collect.apply_history(history, [current], datetime(2026, 11, 13, 12, tzinfo=timezone.utc))
+        self.assertEqual(current.streak, 8)
+        self.assertFalse(collect.pick_stable([current]))
+
     def test_country_limit_is_a_hard_cap(self):
         nodes = [node(country="NL", ident=str(i)) for i in range(30)]
         self.assertEqual(len(collect.pick_diverse(nodes, 200, 12)), 12)
@@ -158,6 +190,13 @@ class SelectionTests(unittest.TestCase):
 
 
 class PublicationTests(unittest.TestCase):
+    def test_even_sample_medians_average_both_middle_values(self):
+        samples = [node(latency_ms=30, speed_mbps=1.5), node(latency_ms=11, speed_mbps=3.5)]
+        with tempfile.TemporaryDirectory() as tmp:
+            report = collect.write_outputs([], samples, collect.Stats(), output_dir=Path(tmp))
+        self.assertEqual(report["median_latency_ms"], 20.5)
+        self.assertEqual(report["median_speed_mbps"], 2.5)
+
     def run_collection(self, tmp, verified):
         output = Path(tmp)
         with ExitStack() as stack:

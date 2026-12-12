@@ -164,12 +164,12 @@ def one_node_history(streak: int, gap_hours: float, first_hours: float) -> dict:
     last = (NOW - timedelta(hours=gap_hours)).strftime(STAMP)
     first = (NOW - timedelta(hours=first_hours)).strftime(STAMP)
     return {"nodes": {"k": {
-        "streak": streak, "first": first, "last": last, "runs": 10}}}
+        "streak": streak, "tls_streak": streak, "first": first, "last": last, "runs": 10}}}
 
 
 def node_after(history: dict) -> Node:
     node = Node(raw="vless://x@1.2.3.4:443", proto="vless",
-                host="1.2.3.4", port=443, ident="k")
+                host="1.2.3.4", port=443, ident="k", verified=True, tls_ok=True)
     apply_history(history, [node], NOW)
     return node
 

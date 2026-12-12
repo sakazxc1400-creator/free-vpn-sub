@@ -3,7 +3,7 @@ import { CopyButton, Icon, SectionHeading } from "./Primitives.jsx";
 import { DONATION_URL, GITHUB, TON } from "../config.js";
 
 export function Guide() {
-  return <section className="section guide-section" id="how-it-works" aria-labelledby="guide-title" data-reveal><SectionHeading index="03" eyebrow="FROM LINK TO CONNECTION" title="Three steps. No account.">The subscription is a list of configurations. You still need a compatible VPN client installed.</SectionHeading><div className="steps-grid">{[
+  return <section className="section guide-section" id="how-it-works" aria-labelledby="guide-title" data-reveal><SectionHeading id="guide-title" index="03" eyebrow="FROM LINK TO CONNECTION" title="Three steps. No account.">The subscription is a list of configurations. You still need a compatible VPN client installed.</SectionHeading><div className="steps-grid">{[
     ["01", "Install your client.", "Choose Hiddify on desktop or mobile, v2rayNG on Android, or a Mihomo-based client for the YAML subscription.", "Get Hiddify", "https://github.com/hiddify/hiddify-app/releases", "globe"],
     ["02", "Add the subscription.", "Copy one link above. In your client, choose the option to add a subscription from a URL.", "Choose a link", "#connect", "link"],
     ["03", "Choose and connect.", "Refresh the profile, select a server, and connect. Switch nodes if one stops responding between checks.", "Inspect the nodes", "#network", "arrow"],

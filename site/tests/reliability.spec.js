@@ -81,9 +81,45 @@ test("future and stale timestamps are explicit, not fresh", async ({ page }) => 
   await page.goto("/");
   await expect(page.getByText("This snapshot has a future timestamp. Its freshness cannot be verified.")).toBeVisible();
   await expect(page.getByText("Snapshot time is in the future").first()).toBeVisible();
+  await expect(page.locator(".glass-snapshot")).toContainText("Snapshot time is in the future");
+  await expect(page.locator(".glass-snapshot .status-dot")).toHaveClass(/neutral/);
   await routeData(page, { stats: { ...freshStats(), updated: new Date(Date.now() - 86400000).toISOString() } });
   await page.reload();
   await expect(page.getByText(/This snapshot is older than 8 hours/)).toBeVisible();
+  await expect(page.locator(".glass-snapshot .status-dot")).toHaveClass(/neutral/);
+  await expect(page.locator(".plan-count .status-dot")).toHaveClass(/neutral/);
+});
+
+test("the selected tab stays highlighted after changing screen width", async ({ page }) => {
+  await routeData(page);
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  const active = page.getByRole("tab", { name: "Clash / Mihomo" });
+  await active.click();
+  await page.setViewportSize({ width: 1200, height: 850 });
+  await expect.poll(async () => {
+    const indicator = await page.locator(".tab-indicator").boundingBox();
+    const tab = await active.boundingBox();
+    return Math.max(Math.abs(indicator.x - tab.x), Math.abs(indicator.width - tab.width));
+  }).toBeLessThan(2);
+});
+
+test("each named section points to its own heading", async ({ page }) => {
+  await routeData(page);
+  await page.goto("/");
+  for (const id of ["connect", "network", "how-it-works"]) {
+    const section = page.locator(`#${id}`);
+    await expect(section).toHaveAccessibleName(await section.locator("h2").innerText());
+  }
+});
+
+test("a missing count is distinct from an empty subscription", async ({ page }) => {
+  await routeData(page, { stats: { updated: new Date().toISOString(), published: 2 } });
+  await page.goto("/");
+  await expect(page.getByText("2 servers in this snapshot")).toBeVisible();
+  await page.getByRole("tab", { name: "Stable", exact: true }).click();
+  await expect(page.getByText("Server count unavailable")).toBeVisible();
 });
 
 test("empty stable subscription has an honest state", async ({ page }) => {

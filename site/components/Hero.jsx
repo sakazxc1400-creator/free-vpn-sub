@@ -17,7 +17,12 @@ export default function Hero({ network }) {
   useParallax(hero);
   const { stats, now } = network;
   const data = stats.data;
-  const state = stats.status === "loading" && !data ? "Checking public data" : stats.status === "error" && !data ? "Public data unavailable" : snapshotState(data?.updated, now) === "fresh" ? age(data?.updated, now) : snapshotState(data?.updated, now) === "unknown" ? "Update time unavailable" : "Older snapshot — not a live check";
+  const freshness = snapshotState(data?.updated, now);
+  const fresh = stats.status === "ready" && freshness === "fresh";
+  let state = age(data?.updated, now);
+  if (stats.status === "error") state = data ? "Refresh failed. Showing saved data." : "Public data unavailable";
+  else if (!data) state = "Checking public data";
+  else if (freshness === "stale") state = `Older snapshot · ${state}`;
   return <section className="hero" aria-labelledby="hero-title" ref={hero}>
     <div className="hero-copy">
       <div className="eyebrow hero-eyebrow"><span className="pulse-dot" />OPEN SOURCE · COMMUNITY SERVERS</div>
@@ -29,7 +34,7 @@ export default function Hero({ network }) {
     <div className="hero-visual" aria-label="Illustration of a distributed network, not live telemetry">
       <div className="visual-halo" /><NetworkArtwork />
       <div className="glass-orbit glass"><Icon name="globe" size={20} /><div><strong>One subscription</strong><span>Six supported protocols</span></div></div>
-      <div className="glass-snapshot glass"><span className={`status-dot ${stats.status === "ready" ? "" : "neutral"}`} /><div><strong>{data ? `${data.published} selected servers` : "Public network snapshot"}</strong><span>{state}</span></div></div>
+      <div className="glass-snapshot glass"><span className={`status-dot ${fresh ? "" : "neutral"}`} /><div><strong>{data ? `${data.published} selected servers` : "Public network snapshot"}</strong><span>{state}</span></div></div>
       <div className="verification-note"><Icon name="shield" size={18} /><span>Real traffic, not just open ports.</span></div>
     </div>
   </section>;

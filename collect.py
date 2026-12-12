@@ -23,6 +23,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from statistics import median
 
 import geo
 import probe
@@ -97,6 +98,7 @@ class Node:
     speed_mbps: float | None = None
     streak: int = 0
     uptime_hours: float = 0.0
+    tls_streak: int = 0
 
     @property
     def key(self) -> str:
@@ -104,7 +106,8 @@ class Node:
 
     @property
     def addr(self) -> str:
-        return f"{self.host}:{self.port}"
+        host = f"[{self.host}]" if ":" in self.host else self.host
+        return f"{host}:{self.port}"
 
 
 @dataclass
@@ -234,12 +237,10 @@ def fetch(url: str) -> str | None:
 def extract_links(payload: str) -> list[str]:
     """Ссылки из текста, при неудаче из base64."""
     links = LINK_RE.findall(payload)
-    if links:
-        return [link[:MAX_LINK_LENGTH] for link in links]
-    decoded = b64_decode_loose(payload)
-    if decoded:
-        return [link[:MAX_LINK_LENGTH] for link in LINK_RE.findall(decoded)]
-    return []
+    if not links:
+        links = LINK_RE.findall(b64_decode_loose(payload) or "")
+    # Truncation can turn a link into a different, apparently valid config.
+    return [link for link in links if len(link) <= MAX_LINK_LENGTH]
 
 
 def identity_digest(value: object) -> str:
@@ -391,6 +392,8 @@ def parse_uri_style(link: str, proto: str) -> Node | None:
 
 def parse_link(link: str) -> Node | None:
     """Ссылка -> узел, или None. Исключений не бросает."""
+    if len(link) > MAX_LINK_LENGTH:
+        return None
     link = link.strip().rstrip(",;")
     scheme = link.split("://", 1)[0].lower() if "://" in link else ""
 
@@ -518,6 +521,11 @@ def apply_history(history: dict, nodes: list[Node], now: datetime) -> None:
             first = stamp
 
         node.streak = streak
+        # Older v3 entries only recorded traffic. Keep their uptime, but
+        # never infer successful HTTPS checks from those observations.
+        node.tls_streak = 0
+        if node.verified and node.tls_ok:
+            node.tls_streak = min(streak, count(prev.get("tls_streak")) + 1)
         started = parse_stamp(str(first))
         if started is None or started > now:
             started = now
@@ -526,6 +534,7 @@ def apply_history(history: dict, nodes: list[Node], now: datetime) -> None:
         node.uptime_hours = round(hours, 1)
         stored[key] = {
             "streak": streak,
+            "tls_streak": node.tls_streak,
             "first": first,
             "last": stamp,
             "runs": count(prev.get("runs")) + 1,
@@ -546,6 +555,7 @@ def apply_history(history: dict, nodes: list[Node], now: datetime) -> None:
             continue
         if entry.get("streak"):
             entry["streak"] = 0
+            entry["tls_streak"] = 0
 
     history["updated"] = stamp
     history["count"] = len(stored)
@@ -561,7 +571,7 @@ def save_history(history: dict, path: Path | None = None) -> None:
 
 
 def pick_stable(nodes: list[Node]) -> list[Node]:
-    return [n for n in nodes if n.streak >= STABLE_RUNS]
+    return [n for n in nodes if n.verified and n.tls_ok and n.tls_streak >= STABLE_RUNS]
 
 
 def previous_report() -> dict | None:
@@ -708,7 +718,7 @@ def write_outputs(nodes: list[Node], full: list[Node], stats: Stats,
     }
 
     latencies = [n.latency_ms for n in full if n.latency_ms is not None]
-    speeds = sorted(n.speed_mbps for n in full if n.speed_mbps is not None)
+    speeds = [n.speed_mbps for n in full if n.speed_mbps is not None]
 
     report = {
         "updated": updated,
@@ -731,11 +741,9 @@ def write_outputs(nodes: list[Node], full: list[Node], stats: Stats,
         "by_protocol": stats.by_proto,
         "by_country": stats.by_country,
         "best_latency_ms": min(latencies) if latencies else None,
-        "median_latency_ms": (
-            sorted(latencies)[len(latencies) // 2] if latencies else None
-        ),
-        "best_speed_mbps": speeds[-1] if speeds else None,
-        "median_speed_mbps": speeds[len(speeds) // 2] if speeds else None,
+        "median_latency_ms": median(latencies) if latencies else None,
+        "best_speed_mbps": max(speeds) if speeds else None,
+        "median_speed_mbps": median(speeds) if speeds else None,
     }
     (output_dir / "stats.json").write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
@@ -996,7 +1004,7 @@ def main() -> int:
     now = datetime.now(timezone.utc)
     history = load_history()
     apply_history(history, selected_pool, now)
-    veterans = sum(1 for n in selected_pool if n.streak >= STABLE_RUNS)
+    veterans = len(pick_stable(selected_pool))
     log(f"      Держатся {STABLE_RUNS}+ прогонов подряд: {veterans}")
 
     log("[6/6] Определяю страны...")

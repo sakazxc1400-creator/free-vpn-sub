@@ -66,7 +66,9 @@ the published subpath rather than only on the Vite development server.
 
 1. TCP reachability and successful DNS resolution never count as traffic verification.
 2. Zero traffic-verified nodes or zero HTTPS-verified nodes abort publication.
-3. Everyday, stable, and Clash subscriptions exclude failed HTTPS probes.
+3. Everyday, stable, and Clash subscriptions exclude failed HTTPS probes. Stable
+   requires six consecutive HTTPS successes. The separate `tls_streak` counter
+   starts at zero for older v3 records. Traffic uptime remains independent.
 4. The full subscription may contain traffic-working nodes that failed HTTPS.
 5. Endpoint deduplication prefers verified HTTPS before latency.
 6. The per-country cap is a hard cap: a subscription can contain fewer than 200 nodes.
