@@ -12,12 +12,18 @@ export function snapshotState(value, now) {
   return "fresh";
 }
 
-export function age(value, now) {
+export function age(value, now, ru = false) {
   const state = snapshotState(value, now);
-  if (state === "unknown") return "Update time unavailable";
-  if (state === "future") return "Snapshot time is in the future";
+  if (state === "unknown") return ru ? "Нет времени обновления" : "Update time unavailable";
+  if (state === "future") return ru ? "Дата обновления в будущем" : "Snapshot time is in the future";
   const time = timestamp(value);
   const minutes = Math.floor((now - time) / 60000);
+  if (ru) {
+    if (minutes < 1) return "Обновлено только что";
+    if (minutes < 60) return `Обновлено ${minutes} мин назад`;
+    if (minutes < 1440) return `Обновлено ${Math.floor(minutes / 60)} ч назад`;
+    return `Обновлено ${Math.floor(minutes / 1440)} дн назад`;
+  }
   if (minutes < 1) return "Updated just now";
   if (minutes < 60) return `Updated ${minutes}m ago`;
   if (minutes < 1440) return `Updated ${Math.floor(minutes / 60)}h ago`;
@@ -40,6 +46,7 @@ export function validNode(node) {
     && typeof node.proto === "string" && ["vless", "vmess", "trojan", "ss", "hysteria2", "tuic"].includes(node.proto)
     && typeof node.cc === "string" && (node.cc === "" || /^[A-Z]{2}$/.test(node.cc))
     && typeof node.tls === "boolean" && typeof node.url === "string" && node.url.length <= 32768
+    && !/[\r\n\0]/.test(node.url)
     && /^(vless|vmess|trojan|ss|hysteria2|hy2|tuic):\/\//i.test(node.url)
     && (node.ms === null || (typeof node.ms === "number" && Number.isFinite(node.ms) && node.ms >= 0))
     && (node.mbps == null || (typeof node.mbps === "number" && Number.isFinite(node.mbps) && node.mbps >= 0));

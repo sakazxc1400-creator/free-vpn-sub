@@ -1,6 +1,13 @@
+import { useLocale } from "../locale.jsx";
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 const paths = {
+  chart: <path d="M4 20v-7m8 7V4m8 16V9" strokeWidth="2.5"/>,
+  tune: <path d="M3 7h3m4 0h11M3 17h11m4 0h3M6 4v6m12 4v6"/>,
+  share: <path d="M12 15V2m-5 5 5-5 5 5M6 10H4v11h16V10h-2"/>,
+  expand: <path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/>,
+  shrink: <path d="M3 9h6V3m6 0v6h6M3 15h6v6m6 0v-6h6"/>,
+  layers: <path d="m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/> ,
   qr: <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14v3h3v4m4-7v3m0 4h-.1M6.5 6.5h.1m11 0h.1M6.5 17.5h.1" />,
   back: <path d="m15 5-7 7 7 7"/>,
   next: <path d="m9 5 7 7-7 7"/>,
@@ -35,7 +42,8 @@ export function Icon({ name = "arrow", size = 20, ...props }) {
 }
 
 export function Brand() {
-  return <a className="brand" href="#" aria-label="Free VPN Sub home">
+  const { t } = useLocale();
+  return <a className="brand" href="#" aria-label={t("Free VPN Sub home","Free VPN Sub, на главную")}>
     <img src="./favicon.svg" alt="" width="33" height="33" />
     <span>FreeVPN Sub</span>
   </a>;
@@ -53,6 +61,7 @@ export async function copyText(text) {
 }
 
 export function CopyButton({ value, children = "Copy link", className = "", iconOnly = false, label = "Copy server link" }) {
+  const { t } = useLocale();
   const [result, setResult] = useState("");
   const timer = useRef(null);
   useEffect(() => { setResult(""); return () => clearTimeout(timer.current); }, [value]);
@@ -62,15 +71,18 @@ export function CopyButton({ value, children = "Copy link", className = "", icon
     clearTimeout(timer.current);
     timer.current = setTimeout(() => setResult(""), 2400);
   };
-  return <button type="button" className={`button ${className} ${result === "Copied" ? "copied" : ""}`} onClick={copy} aria-label={iconOnly ? (result || label) : undefined}>
+  const message = result === "Copied" ? t("Copied","Готово") : result && t("Copy failed","Ошибка копирования");
+  return <button type="button" className={`button ${className} ${result === "Copied" ? "copied" : ""}`} onClick={copy} aria-label={iconOnly ? (message || label) : undefined}>
     <Icon name={result === "Copied" ? "check" : "copy"} size={18} />
-    <span className={iconOnly ? "sr-only" : ""} aria-live="polite" aria-atomic="true">{result || children}</span>
+    <span className={iconOnly ? "sr-only" : ""} aria-live="polite" aria-atomic="true">{message || children}</span>
   </button>;
 }
 
-const THEME_OPTIONS = [["system", "system", "System"], ["light", "sun", "Light"], ["dark", "moon", "Dark"]];
+const themeOptions = t => [["system", "system", t("System","Системная")], ["light", "sun", t("Light","Светлая")], ["dark", "moon", t("Dark","Тёмная")]];
 
 export function ThemeControl({ theme }) {
+  const { t } = useLocale();
+  const THEME_OPTIONS = themeOptions(t);
   const list = useRef(null);
   const measure = () => {
     const element = list.current;
@@ -95,5 +107,5 @@ export function ThemeControl({ theme }) {
     theme.setPreference(THEME_OPTIONS[next][0]);
     list.current?.querySelectorAll('[role="radio"]')[next]?.focus();
   };
-  return <div className="theme-control glass" role="radiogroup" aria-label="Theme" ref={list} onKeyDown={onKeyDown}><span className="theme-indicator" aria-hidden="true" />{THEME_OPTIONS.map(([value, icon, label]) => <button key={value} type="button" role="radio" title={label} aria-checked={theme.preference === value} tabIndex={theme.preference === value ? 0 : -1} onClick={() => theme.setPreference(value)}><Icon name={icon} size={16} /><span className="sr-only">{label}</span></button>)}</div>;
+  return <div className="theme-control glass" role="radiogroup" aria-label={t("Theme","Тема")} ref={list} onKeyDown={onKeyDown}><span className="theme-indicator" aria-hidden="true" />{THEME_OPTIONS.map(([value, icon, label]) => <button key={value} type="button" role="radio" title={label} aria-checked={theme.preference === value} tabIndex={theme.preference === value ? 0 : -1} onClick={() => theme.setPreference(value)}><Icon name={icon} size={16} /><span className="sr-only">{label}</span></button>)}</div>;
 }

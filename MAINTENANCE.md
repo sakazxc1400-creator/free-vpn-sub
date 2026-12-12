@@ -117,6 +117,18 @@ is bundled locally as `site/public/assets/black-marble.jpg`. Credit to NASA Eart
 Observatory, Joshua Stevens, using Suomi NPP VIIRS data from Miguel Román,
 NASA Goddard Space Flight Center.
 
+The website uses the browser language on the first visit (Russian or English)
+and stores explicit language choices under `fvps-language`. The two views of
+the globe share a projection. The renderer draws a lower-resolution frame
+during rotation and finishes the detailed surface in slices.
+
+The report uses the full-network breakdown in stats.json. Country and
+protocol rows link to their published TXT files. The table, globe picker
+and exports all use the smaller Everyday nodes.json dataset.
+`site/selection.js` defines the shareable parameters, ordering and export
+formats. Anything typed into search and the local favorites list stay out
+of filter URLs. Exports are generated on demand with no upload.
+
 The arrows rotate the globe through countries in the Everyday list. Clicking
 the country filters the table. The points in `site/coordinates.json` use the
 label coordinates from [Natural Earth 1:50m Admin 0 countries](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/).

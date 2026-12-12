@@ -1,3 +1,6 @@
+import { readSelection } from "./selection.js";
+import { LocaleProvider, useLocale } from "./locale.jsx";
+import Report from "./components/Report.jsx";
 import React, { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import useNetwork from "./hooks/useNetwork.js";
@@ -12,9 +15,25 @@ import "./styles.css";
 
 function App() {
   const network = useNetwork();
+  const { t, ru, switchLanguage } = useLocale();
+  const [report,setReport] = useState(false);
+  const [picker,setPicker] = useState(false);
+  useEffect(() => {
+    const keys = event => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        if (!document.querySelector("dialog[open]")) setPicker(true);
+      }
+    };
+    document.addEventListener("keydown",keys);
+    return () => document.removeEventListener("keydown",keys);
+  }, []);
   const theme = useTheme();
   const page = useRef(null);
-  const [location, setLocation] = useState({ code: "" });
+  const [location, setLocation] = useState(() => ({ code:readSelection().code }));
+  useEffect(() => {
+    if (window.location.hash === "#network") document.getElementById("network").scrollIntoView({behavior:"instant"});
+  },[]);
   const explore = code => {
     setLocation({ code, explore:true });
     document.getElementById("network").scrollIntoView();
@@ -25,27 +44,31 @@ function App() {
   }, []);
 
   return <div ref={page} className="page-shell">
-    <a className="skip-link" href="#main-content">Skip to content</a>
+    <a className="skip-link" href="#main-content">{t("Skip to content","К содержимому")}</a>
     <header><div className="bar width">
       <Brand />
-      <nav aria-label="Main navigation">
-        <a href="#connect">Subscription</a>
-        <a href="#network">Servers</a>
-        <a href="#how-it-works">Setup guide</a>
+      <nav aria-label={t("Main navigation","Навигация")}>
+        <a href="#connect">{t("Subscription","Подписка")}</a>
+        <a href="#network">{t("Servers","Серверы")}</a>
+        <button onClick={() => setReport(true)}>{t("Network report","Отчёт")}</button>
+        <a href="#how-it-works">{t("Setup guide","Настройка")}</a>
       </nav>
       <div className="header-actions">
+        <button className="command" aria-label={t("Find country","Найти страну")} title="Ctrl / ⌘ K" onClick={() => setPicker(true)}><Icon name="search" size={18}/></button>
+        <button className="language" title={ru ? "English" : "Русский"} onClick={switchLanguage}>{ru ? "EN" : "RU"}</button>
         <ThemeControl theme={theme} />
         <a className="github-link" href={GITHUB} aria-label="GitHub repository" title="GitHub"><Icon name="github" size={21}/></a>
       </div>
     </div></header>
     <main id="main-content">
-      <Hero network={network} onExplore={explore} country={location.code}/>
-      <Network network={network} location={location} onCountry={code => setLocation({ code })} />
+      <Hero picker={picker} setPicker={setPicker} network={network} onExplore={explore} country={location.code}/>
+      <Network showReport={() => setReport(true)} network={network} location={location} onCountry={code => setLocation({ code })} />
       <Guide />
       <div className="width"><Principles /><Support /></div>
     </main>
     <Footer />
+    {report && <Report network={network} dismiss={() => setReport(false)}/>}
   </div>;
 }
 
-createRoot(document.getElementById("root")).render(<App />);
+createRoot(document.getElementById("root")).render(<LocaleProvider><App /></LocaleProvider>);
